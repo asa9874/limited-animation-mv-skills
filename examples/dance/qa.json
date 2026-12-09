@@ -1,0 +1,151 @@
+{
+  "canvas": {
+    "size": [
+      448,
+      672
+    ],
+    "anchor": [
+      218,
+      635
+    ]
+  },
+  "playback": "loop",
+  "exposures": [
+    {
+      "pose": "01-left",
+      "ms": 260
+    },
+    {
+      "pose": "02-down",
+      "ms": 120
+    },
+    {
+      "pose": "03-right",
+      "ms": 260
+    },
+    {
+      "pose": "04-up",
+      "ms": 140
+    }
+  ],
+  "unique_rgba_drawings_in_timeline": 4,
+  "cycle_ms": 780,
+  "poses": {
+    "01-left": {
+      "bbox_xyxy": [
+        104,
+        33,
+        376,
+        636
+      ],
+      "edge_clearance_ltrb": [
+        104,
+        33,
+        72,
+        36
+      ],
+      "transparent_pixels": 225531,
+      "partial_alpha_pixels": 75019,
+      "low_alpha_pixels_removed": 24913
+    },
+    "02-down": {
+      "bbox_xyxy": [
+        131,
+        84,
+        374,
+        636
+      ],
+      "edge_clearance_ltrb": [
+        131,
+        84,
+        74,
+        36
+      ],
+      "transparent_pixels": 230482,
+      "partial_alpha_pixels": 70112,
+      "low_alpha_pixels_removed": 21929
+    },
+    "03-right": {
+      "bbox_xyxy": [
+        57,
+        30,
+        391,
+        635
+      ],
+      "edge_clearance_ltrb": [
+        57,
+        30,
+        57,
+        37
+      ],
+      "transparent_pixels": 225073,
+      "partial_alpha_pixels": 75708,
+      "low_alpha_pixels_removed": 31273
+    },
+    "04-up": {
+      "bbox_xyxy": [
+        118,
+        36,
+        368,
+        636
+      ],
+      "edge_clearance_ltrb": [
+        118,
+        36,
+        80,
+        36
+      ],
+      "transparent_pixels": 226578,
+      "partial_alpha_pixels": 74098,
+      "low_alpha_pixels_removed": 26900
+    }
+  },
+  "unused_drawings": [],
+  "transitions": [
+    {
+      "from": "01-left",
+      "to": "02-down",
+      "silhouette_iou": 0.4733
+    },
+    {
+      "from": "02-down",
+      "to": "03-right",
+      "silhouette_iou": 0.5241
+    },
+    {
+      "from": "03-right",
+      "to": "04-up",
+      "silhouette_iou": 0.5125
+    },
+    {
+      "from": "04-up",
+      "to": "01-left",
+      "silhouette_iou": 0.5342
+    }
+  ],
+  "exports": {
+    "apng": {
+      "frames": 4,
+      "durations_ms": [
+        260,
+        120,
+        260,
+        140
+      ],
+      "cycle_ms": 780,
+      "loop_field": 0
+    },
+    "gif": {
+      "frames": 4,
+      "durations_ms": [
+        260,
+        120,
+        260,
+        140
+      ],
+      "cycle_ms": 780,
+      "loop_field": 0,
+      "alpha_threshold": 128
+    }
+  }
+}

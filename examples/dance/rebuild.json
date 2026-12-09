@@ -1,0 +1,45 @@
+{
+  "canvas": {
+    "size": [
+      448,
+      672
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "playback": "loop",
+  "poses": {
+    "01-left": {
+      "file": "frames/pose-01-left.png"
+    },
+    "02-down": {
+      "file": "frames/pose-02-down.png"
+    },
+    "03-right": {
+      "file": "frames/pose-03-right.png"
+    },
+    "04-up": {
+      "file": "frames/pose-04-up.png"
+    }
+  },
+  "timeline": [
+    {
+      "pose": "01-left",
+      "ms": 260
+    },
+    {
+      "pose": "02-down",
+      "ms": 120
+    },
+    {
+      "pose": "03-right",
+      "ms": 260
+    },
+    {
+      "pose": "04-up",
+      "ms": 140
+    }
+  ]
+}

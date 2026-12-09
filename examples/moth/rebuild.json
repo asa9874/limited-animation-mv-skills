@@ -1,0 +1,45 @@
+{
+  "canvas": {
+    "size": [
+      720,
+      560
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "playback": "loop",
+  "poses": {
+    "01-fold": {
+      "file": "frames/pose-01-fold.png"
+    },
+    "02-stroke": {
+      "file": "frames/pose-02-stroke.png"
+    },
+    "03-level": {
+      "file": "frames/pose-03-level.png"
+    },
+    "04-rise": {
+      "file": "frames/pose-04-rise.png"
+    }
+  },
+  "timeline": [
+    {
+      "pose": "01-fold",
+      "ms": 160
+    },
+    {
+      "pose": "02-stroke",
+      "ms": 70
+    },
+    {
+      "pose": "03-level",
+      "ms": 100
+    },
+    {
+      "pose": "04-rise",
+      "ms": 120
+    }
+  ]
+}

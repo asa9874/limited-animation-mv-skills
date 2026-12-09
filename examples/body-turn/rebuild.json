@@ -1,0 +1,52 @@
+{
+  "canvas": {
+    "size": [
+      880,
+      495
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "playback": "once",
+  "poses": {
+    "01-start": {
+      "file": "frames/pose-01-start.png"
+    },
+    "02-lead": {
+      "file": "frames/pose-02-lead.png"
+    },
+    "03-pass": {
+      "file": "frames/pose-03-pass.png"
+    },
+    "04-turn": {
+      "file": "frames/pose-04-turn.png"
+    },
+    "05-settle": {
+      "file": "frames/pose-05-settle.png"
+    }
+  },
+  "timeline": [
+    {
+      "pose": "01-start",
+      "ms": 260
+    },
+    {
+      "pose": "02-lead",
+      "ms": 90
+    },
+    {
+      "pose": "03-pass",
+      "ms": 80
+    },
+    {
+      "pose": "04-turn",
+      "ms": 150
+    },
+    {
+      "pose": "05-settle",
+      "ms": 420
+    }
+  ]
+}

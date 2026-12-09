@@ -1,0 +1,151 @@
+{
+  "canvas": {
+    "size": [
+      720,
+      560
+    ],
+    "anchor": [
+      360,
+      265
+    ]
+  },
+  "playback": "loop",
+  "exposures": [
+    {
+      "pose": "01-fold",
+      "ms": 160
+    },
+    {
+      "pose": "02-stroke",
+      "ms": 70
+    },
+    {
+      "pose": "03-level",
+      "ms": 100
+    },
+    {
+      "pose": "04-rise",
+      "ms": 120
+    }
+  ],
+  "unique_rgba_drawings_in_timeline": 4,
+  "cycle_ms": 450,
+  "poses": {
+    "01-fold": {
+      "bbox_xyxy": [
+        183,
+        36,
+        533,
+        524
+      ],
+      "edge_clearance_ltrb": [
+        183,
+        36,
+        187,
+        36
+      ],
+      "transparent_pixels": 291526,
+      "partial_alpha_pixels": 111660,
+      "low_alpha_pixels_removed": 29257
+    },
+    "02-stroke": {
+      "bbox_xyxy": [
+        28,
+        165,
+        676,
+        522
+      ],
+      "edge_clearance_ltrb": [
+        28,
+        165,
+        44,
+        38
+      ],
+      "transparent_pixels": 274521,
+      "partial_alpha_pixels": 128662,
+      "low_alpha_pixels_removed": 41218
+    },
+    "03-level": {
+      "bbox_xyxy": [
+        42,
+        154,
+        679,
+        522
+      ],
+      "edge_clearance_ltrb": [
+        42,
+        154,
+        41,
+        38
+      ],
+      "transparent_pixels": 280061,
+      "partial_alpha_pixels": 123126,
+      "low_alpha_pixels_removed": 21953
+    },
+    "04-rise": {
+      "bbox_xyxy": [
+        105,
+        80,
+        621,
+        525
+      ],
+      "edge_clearance_ltrb": [
+        105,
+        80,
+        99,
+        35
+      ],
+      "transparent_pixels": 270338,
+      "partial_alpha_pixels": 132844,
+      "low_alpha_pixels_removed": 29208
+    }
+  },
+  "unused_drawings": [],
+  "transitions": [
+    {
+      "from": "01-fold",
+      "to": "02-stroke",
+      "silhouette_iou": 0.4002
+    },
+    {
+      "from": "02-stroke",
+      "to": "03-level",
+      "silhouette_iou": 0.4512
+    },
+    {
+      "from": "03-level",
+      "to": "04-rise",
+      "silhouette_iou": 0.6557
+    },
+    {
+      "from": "04-rise",
+      "to": "01-fold",
+      "silhouette_iou": 0.5973
+    }
+  ],
+  "exports": {
+    "apng": {
+      "frames": 4,
+      "durations_ms": [
+        160,
+        70,
+        100,
+        120
+      ],
+      "cycle_ms": 450,
+      "loop_field": 0
+    },
+    "gif": {
+      "frames": 4,
+      "durations_ms": [
+        160,
+        70,
+        100,
+        120
+      ],
+      "cycle_ms": 450,
+      "loop_field": 0,
+      "alpha_threshold": 128
+    }
+  }
+}
