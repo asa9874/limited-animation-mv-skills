@@ -26,3 +26,5 @@ Act as the animator. Use the fewest drawings that clearly convey the requested a
 3. Export transparent PNG drawings and a playable loop or one-shot. Use `scripts/animate.py` for local registration, timing, PNG, GIF and APNG exports, and decoding checks. GIF is a palette preview with binary alpha. APNG carries the RGBA edges. See [manifest and tools](references/tools.md). Inspect the encoded result and report any visual issues that remain.
 
 Consult [research notes](references/research.md) when matching a production approach or checking a format choice.
+
+When working with `camera-direction`, hand over cel IDs, exposure timings, source-space landmarks, and safe art margins. Use a shared timeline so the camera can frame the action while preserving the chosen exposure.

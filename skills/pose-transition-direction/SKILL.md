@@ -51,3 +51,5 @@ Read [the motion playbook](references/motion-playbook.md) for eight techniques, 
 Build a plain blocking pass and a styled pass. If the user requests alternate treatments, vary cue assignment, motion hierarchy, framing or transition mechanism while keeping the artwork comparable. At speed inspect first-read pose clarity, ground contact, spacing, and the quiet hold. Scrub for occlusion coverage, cropped extremities, and alpha trails. Verify video cadence, duration, and audio alignment after export. Report any art limitations visible in the resulting edit and decisions made in the absence of music.
 
 Read [research and evaluation](references/research.md) for sources and their application.
+
+When working with `camera-direction`, hand over the pose-swap frames, subject path, contact timing, and any wipe or smear direction. Check those effects against the projected motion and framing from the shared camera.

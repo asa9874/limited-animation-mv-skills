@@ -2,12 +2,13 @@
 
 [한국어](README.ko.md)
 
-Two Agent Skills for making expressive 2D character animation from a small set of drawings. Direct the poses, decide how long each drawing holds, and turn the changes into readable movement for character loops and anime or Vocaloid music videos.
+Three Agent Skills for making expressive 2D character animation from a small set of drawings. Direct the poses, time the transitions, and plan the camera for character loops and anime or Vocaloid music videos.
 
 | Skill | Use it for | Output |
 |---|---|---|
 | [`limited-animation`](skills/limited-animation/SKILL.md) | Art direction, reference consistency, pose planning, registration, and exposure timing | Transparent PNG drawings, GIF and APNG previews, and a render QA report |
 | [`pose-transition-direction`](skills/pose-transition-direction/SKILL.md) | MV pose transitions, grounded bounce, anticipation, follow-through, graphics, and sound cues | A shot-by-shot transition plan and a local spring-curve sampler |
+| [`camera-direction`](skills/camera-direction/SKILL.md) | Shot size, staging, dynamic camera, parallax, lens and focus, camera timing, and shot continuity | A framing and camera plan, with separate reproducible 16:9 studies |
 
 ## Examples
 
@@ -38,6 +39,15 @@ The GIFs are silent previews. The linked MP4s include stereo effects. [Technique
 | <img src="examples/pose-transitions/combinations/multiplane-lighting-cue.gif" width="210" alt="A camera moves through layered stage elements while the spotlight tracks the character"> |
 | The camera opens up the stage while the light guides attention to each pose and its contact with the floor. |
 
+### 16:9 camera studies
+
+| Dolly vs. Zoom | Whip Follow + Directional Smear |
+|---|---|
+| <img src="examples/camera-direction/dolly-vs-zoom.gif" width="280" alt="Side-by-side dolly and zoom comparison with the same subject size"> | <img src="examples/camera-direction/combinations/whip-smear.gif" width="280" alt="A fast camera move and short directional smear combine around the jump"> |
+| [MP4](examples/camera-direction/dolly-vs-zoom.mp4) | [MP4](examples/camera-direction/combinations/whip-smear.mp4) |
+
+[All seven individual camera studies, two combination studies, and reproduction steps](examples/camera-direction/README.md)
+
 ### Limited animation loops
 
 | Dance loop | Felt moth wingbeat |
@@ -56,13 +66,15 @@ The repository owner generated both reference images with Google Imagen. The fel
 
 ## Install in Codex
 
-Copy either skill folder from `skills/` into the target project's `.agents/skills/` directory. Copy both to use the illustration and editing workflows together. Invoke a skill by name in a Codex chat opened from that project. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+Copy the skill folders you need from `skills/` into the target project's `.agents/skills/` directory. Install all three to combine drawing, pose transition, and camera workflows. Invoke a skill by name in a Codex chat opened from that project. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
 > Use $limited-animation to make a transparent character greeting from my reference. Hold the body during the blink and give the wave a clear accent. Deliver RGBA PNGs and an APNG.
 
 > Use $pose-transition-direction to edit my five drawings for the chorus at 60 fps. Put the first pose change on frame 48, show the jump and landing clearly, and let the hair settle after contact.
 
 > Use $pose-transition-direction with 2.5D Multiplane and Lighting Cue. Give the foreground and background separate depths and keep the floor pool and contact shadow aligned as the camera moves.
+
+> Use $camera-direction to plan a 16:9 chorus reveal. Keep these cels front-facing, bring the camera back as the performer jumps, and preserve screen direction when cutting during the action.
 
 ## Run the local tools
 
@@ -91,7 +103,8 @@ The packaged skills and scripts require no separate paid API, API key, or extern
 | Exposure sheet and encoding checks | [Export tool and JSON manifest](skills/limited-animation/references/tools.md) |
 | Pose-transition treatments and combinations | [Technique recipes](skills/pose-transition-direction/references/transition-techniques.md) |
 | Timing, deformation, and spring curves | [Motion playbook](skills/pose-transition-direction/references/motion-playbook.md) |
-| Production research and sources | [Limited animation](skills/limited-animation/references/research.md) · [Pose transitions](skills/pose-transition-direction/references/research.md) |
+| Framing, camera movement, optics, and continuity | [Camera Direction skill and guides](skills/camera-direction/SKILL.md) |
+| Production research and sources | [Limited animation](skills/limited-animation/references/research.md) · [Pose transitions](skills/pose-transition-direction/references/research.md) · [Camera direction](skills/camera-direction/references/research.md) |
 
 ## License
 
