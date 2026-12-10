@@ -59,3 +59,5 @@ When working with `multiplane-animation`, keep pose swaps, the lead accent, and 
 When working with `animation-vfx-direction`, keep contact, pose swaps and read windows on the transition timeline. Hand off those events and coverage bounds so the visual effects pass can shape ink, impact, light or an optical accent around them.
 
 When working with `typography-direction`, give it the swap and contact cues, reading holds and intended graphic coverage. It decides how the word remains legible or acts as the transition matte over both drawings.
+
+When working with `cinematic-compositing`, provide the contact and recovery timings, pose changes and approved intent of any light cue. Share a floor anchor for the moving shadow and the light receiver.

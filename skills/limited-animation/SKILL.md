@@ -34,3 +34,5 @@ When working with `multiplane-animation`, deliver registered RGBA cels, separate
 When working with `animation-vfx-direction`, share replacement smear cels, silhouette and pivot guides, and the frames of contact or release. Keep overlay ink, trails, or composited lighting on separately controlled effects passes.
 
 When working with `typography-direction`, share the registered cel alpha and protected face and gesture regions so letters can pass behind the acting without obscuring essential information.
+
+When working with `cinematic-compositing`, supply the approved color and alpha, registered contacts, and line or fill passes if available. Identify expression and ink details that must survive the lighting.
