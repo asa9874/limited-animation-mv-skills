@@ -45,7 +45,7 @@ GitHub에서 릴리스를 작성할 때 `v0.1.0`을 선택하거나 해당 커�
 
 - **Limited Animation** · 작화 설계와 캐릭터 일관성, 기준점 정렬, 노출 타이밍, 투명 PNG·GIF·APNG 내보내기
 - **Pose Transition Direction** · 예비 동작, 스쿼시·스트레치, 스프링과 후속 움직임, 그래픽 가림과 박자 연출
-- **제작 예제** · 4장 루프 두 개, 5장 몸 돌리기, 같은 다섯 작화로 만든 60fps MV 전환 세 가지
+- **제작 예제** · 4장 루프 두 개와 같은 다섯 작화로 만든 MV 전환 세 가지. 전환 예제는 GIF 미리보기와 60fps MP4로 제공됩니다.
 
 ## Release body (EN)
 
@@ -53,4 +53,4 @@ Initial release of two Agent Skills for limited character animation and music-vi
 
 - **Limited Animation** · Pose direction, identity consistency, registration, exposure timing, and transparent PNG, GIF, and APNG exports.
 - **Pose Transition Direction** · Anticipation, squash and stretch, spring motion, follow-through, graphic masks, and beat-aligned cuts.
-- **Examples** · Two four-drawing loops, a five-drawing body turn, and three 60 fps transition treatments using the same five drawings.
+- **Examples** · Two four-drawing loops and three MV transition treatments using the same five drawings. Each transition includes a GIF preview and a 60 fps MP4.

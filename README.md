@@ -11,19 +11,31 @@ Two Agent Skills for making expressive 2D character animation from a small set o
 
 ## Examples
 
+### One set of five poses, three MV edits
+
+| Soft Spring | Ribbon Reveal | Beat Pop |
+|---|---|---|
+| <img src="examples/pose-transitions/soft-spring.gif" width="210" alt="Soft Spring with a grounded bounce and delayed hair motion"> | <img src="examples/pose-transitions/ribbon-reveal.gif" width="210" alt="Ribbon Reveal with a graphic wipe over the pose change"> | <img src="examples/pose-transitions/beat-pop.gif" width="210" alt="Beat Pop with quick cuts and a strong final accent"> |
+| Grounded compression, gentle recoil, and delayed hair movement. | A ribbon covers two pose swaps. The jump and landing stay visible. | Pose changes follow a beat grid, with the strongest accent on the final pose. |
+| [60 fps MP4 with sound](examples/pose-transitions/soft-spring-60fps.mp4) | [60 fps MP4 with sound](examples/pose-transitions/ribbon-reveal-60fps.mp4) | [60 fps MP4 with sound](examples/pose-transitions/beat-pop-60fps.mp4) |
+
+The GIFs are silent previews. The MP4s include stereo effects. [Transition timing and verification](skills/pose-transition-direction/references/worked-example.md)
+
+### Limited animation loops
+
 | Dance loop | Felt moth wingbeat |
 |---|---|
 | <img src="examples/dance/animation.gif" width="190" alt="Transparent four-drawing anime dance loop"> | <img src="examples/moth/animation.gif" width="255" alt="Transparent four-drawing felt moth wingbeat"> |
 | Four drawings, 780 ms. Alternating foot contacts and held accents. | Four drawings, 450 ms. A steady body and changing wing silhouettes. |
 
-| Test | Preview | What to watch |
-|---|---|---|
-| Body turn | [5-drawing GIF](examples/body-turn/animation.gif) · [APNG](examples/body-turn/animation.png) | Gaze leads the shoulder turn, followed by the hair. |
-| Soft Spring | [60 fps MP4](examples/pose-transitions/soft-spring-60fps.mp4) | Grounded compression, gentle recoil, and delayed hair movement. |
-| Ribbon Reveal | [60 fps MP4](examples/pose-transitions/ribbon-reveal-60fps.mp4) | The ribbon covers two pose swaps. The jump and landing stay visible. |
-| Beat Pop | [60 fps MP4](examples/pose-transitions/beat-pop-60fps.mp4) | The same five poses cut to a beat grid, with the strongest accent on the final pose. |
+### Input reference images
 
-The three MP4s are finished comparison renders with stereo effects. They reuse the same five character drawings. [Production notes and visual checks](examples/PRODUCTION.md) · [Transition timing and verification](skills/pose-transition-direction/references/worked-example.md)
+| Dance loop | Soft Spring, Ribbon Reveal, and Beat Pop |
+|---|---|
+| <img src="examples/references/dance-reference.png" width="150" alt="User-provided green character with pod-shaped ears and a curled tail"> | <img src="examples/references/pose-transition-reference.png" width="180" alt="User-provided teal twin-tailed chibi idol on a pink background"> |
+| The user supplied this image as the character and rendering reference for the four dance poses. [Original PNG](examples/references/dance-reference.png) | The user supplied this image as the character and style reference for the five pose drawings shared by all three edits. [Original PNG](examples/references/pose-transition-reference.png) |
+
+The felt moth was generated from a text description. [Production notes and visual checks](examples/PRODUCTION.md)
 
 ## Install in Codex
 
@@ -51,7 +63,7 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 
 The packaged skills and scripts require no separate paid API, API key, or external MCP connection.
 
-## Reference
+## Guides
 
 | Topic | Guide |
 |---|---|

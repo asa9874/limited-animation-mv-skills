@@ -11,19 +11,31 @@
 
 ## 제작 예제
 
+### 같은 다섯 작화로 만든 세 가지 MV 전환
+
+| Soft Spring | Ribbon Reveal | Beat Pop |
+|---|---|---|
+| <img src="examples/pose-transitions/soft-spring.gif" width="210" alt="접지감 있는 바운스와 머리카락의 후속 움직임을 보여주는 Soft Spring"> | <img src="examples/pose-transitions/ribbon-reveal.gif" width="210" alt="리본으로 포즈 교체를 가리는 Ribbon Reveal"> | <img src="examples/pose-transitions/beat-pop.gif" width="210" alt="박자에 맞춘 컷과 마지막 포즈의 강세를 보여주는 Beat Pop"> |
+| 발을 기준으로 몸이 눌렸다 복귀하고 머리끝이 늦게 반응합니다. | 두 번의 포즈 교체는 리본으로 가리고 점프와 착지는 보여줍니다. | 박에 맞춰 포즈를 교체하고 마지막 양손 브이에 가장 큰 강세를 줍니다. |
+| [효과음 포함 60fps MP4](examples/pose-transitions/soft-spring-60fps.mp4) | [효과음 포함 60fps MP4](examples/pose-transitions/ribbon-reveal-60fps.mp4) | [효과음 포함 60fps MP4](examples/pose-transitions/beat-pop-60fps.mp4) |
+
+GIF는 무음 미리보기입니다. MP4에는 스테레오 효과음이 들어 있습니다. [전환 타이밍과 검증 기록](skills/pose-transition-direction/references/worked-example.md)
+
+### 리미티드 애니메이션 루프
+
 | 캐릭터 춤 | 펠트 나방 날갯짓 |
 |---|---|
 | <img src="examples/dance/animation.gif" width="190" alt="투명 배경의 4장 캐릭터 춤 루프"> | <img src="examples/moth/animation.gif" width="255" alt="투명 배경의 4장 펠트 나방 루프"> |
 | 4장, 780 ms. 좌우 접지점을 바꾸고 강세 포즈를 길게 유지합니다. | 4장, 450 ms. 몸통을 안정적으로 유지하며 날개 실루엣을 바꿉니다. |
 
-| 예제 | 파일 | 연출 포인트 |
-|---|---|---|
-| 몸 돌리기 | [5장 GIF](examples/body-turn/animation.gif) · [APNG](examples/body-turn/animation.png) | 시선이 어깨 회전을 이끌고 뒤이어 머리카락이 따라옵니다. |
-| Soft Spring | [60fps MP4](examples/pose-transitions/soft-spring-60fps.mp4) | 발을 기준으로 몸이 압축됐다 복귀하고 머리끝이 늦게 반응합니다. |
-| Ribbon Reveal | [60fps MP4](examples/pose-transitions/ribbon-reveal-60fps.mp4) | 두 번의 포즈 교체는 리본으로 가리고, 점프와 착지는 화면에 드러냅니다. |
-| Beat Pop | [60fps MP4](examples/pose-transitions/beat-pop-60fps.mp4) | 같은 다섯 포즈를 박에 맞춰 교체하고 마지막 포즈에 가장 큰 강세를 줍니다. |
+### 사용한 레퍼런스 이미지
 
-세 MP4는 같은 다섯 장의 작화를 재편집한 스테레오 효과음 포함 비교 영상입니다. [제작·시각 검수 기록](examples/PRODUCTION.md) · [전환 타이밍과 검증 기록](skills/pose-transition-direction/references/worked-example.md)
+| 캐릭터 춤 | Soft Spring · Ribbon Reveal · Beat Pop |
+|---|---|
+| <img src="examples/references/dance-reference.png" width="150" alt="완두콩 모양 귀와 말린 꼬리가 있는 연두색 캐릭터 참고 이미지"> | <img src="examples/references/pose-transition-reference.png" width="180" alt="분홍 배경과 청록색 트윈테일이 있는 치비 아이돌 참고 이미지"> |
+| 사용자가 첨부한 이미지입니다. 춤 작화 네 장에서 캐릭터 디자인과 그림체의 기준으로 사용했습니다. [원본 PNG](examples/references/dance-reference.png) | 사용자가 첨부한 이미지입니다. 세 전환 영상에 공통으로 쓰인 다섯 포즈의 캐릭터와 그림체를 맞추는 데 사용했습니다. [원본 PNG](examples/references/pose-transition-reference.png) |
+
+펠트 나방은 텍스트 설명으로 생성했습니다. [제작·시각 검수 기록](examples/PRODUCTION.md)
 
 ## Codex 설치와 호출
 
