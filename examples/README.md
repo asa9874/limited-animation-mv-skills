@@ -5,6 +5,7 @@
 | Gallery | Media |
 |---|---|
 | [Spring Through the Window](music-videos/spring-through-the-window/README.md) | 30-second MP4, the three input references, shot layout, and source |
+| [Paper Star · Scene Expression Direction](scene-expression-direction/README.md) | 13 expression GIFs, a 50-second scored music video, visual review and source |
 | [Limited animation](limited-animation/README.md) | Zundamon dance and felt moth GIFs, exposure sheets, and rebuild steps |
 | [Pose transitions](pose-transitions/README.md) | Nine GIFs, a combination GIF, and three 60 fps MP4s with sound effects |
 | [Camera direction](camera-direction/README.md) | Seven individual studies and two combinations in GIF and MP4 |

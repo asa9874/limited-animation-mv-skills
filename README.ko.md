@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-소수의 작화로 일본 애니메이션풍·보컬로이드 MV를 만드는 Agent Skill 여섯 가지입니다. 캐릭터 연기, 포즈 전환, 카메라, 공간 레이어, 시각 효과, 가사 연출을 조합할 수 있습니다.
+소수의 작화로 일본 애니메이션풍·보컬로이드 MV를 만드는 Agent Skill 일곱 가지입니다. 캐릭터 연기, 포즈 전환, 카메라, 공간 레이어, 시각 효과, 가사 연출을 조합할 수 있습니다.
 
 ## 대표 MV
 
@@ -20,6 +20,33 @@
 |---|---|---|
 | [<img src="examples/music-videos/spring-through-the-window/assets/16623.png" width="250" alt="학교 복도 창문 너머로 보이는 하츠네 미쿠">](examples/music-videos/spring-through-the-window/assets/16623.png) | [<img src="examples/music-videos/spring-through-the-window/assets/16624.png" width="250" alt="분홍 잎이 펼쳐진 나뭇가지 위 고양이">](examples/music-videos/spring-through-the-window/assets/16624.png) | [<img src="examples/music-videos/spring-through-the-window/assets/16625.png" width="250" alt="위에서 내려다본 미쿠와 고양이의 시선 교환">](examples/music-videos/spring-through-the-window/assets/16625.png) |
 
+## 종이별을, 너에게 · 장면 표현 MV
+
+[<img src="examples/scene-expression-direction/media/paper-star-preview.gif" width="480" alt="미쿠가 종이별을 접고 새벽 하늘로 보내는 뮤직비디오의 주요 장면">](examples/scene-expression-direction/media/paper-star.mp4)
+
+50초 동안 달빛 일러스트, 종이 콜라주, 작은 미쿠의 춤, 새벽 옥상 장면을 잇습니다. 오리지널 120 BPM 연주곡과 종이별, 미쿠의 디자인이 서로 다른 표현을 연결합니다. [완성 MP4](examples/scene-expression-direction/media/paper-star.mp4) · [장면별 연출 및 GIF 13편](examples/scene-expression-direction/README.ko.md) · [재현 방법](examples/scene-expression-direction/README.md#reproduce)
+
+<details>
+<summary>13가지 장면 표현 한눈에 보기</summary>
+
+| 표현 방식 | 예제의 사용 목적 | 개별 미리보기 |
+|---|---|---|
+| Single Hero Tableau | 일러스트 한 장과 여백. 짧은 푸시인으로 약속을 오래 보여줍니다. | [GIF](examples/scene-expression-direction/media/single-hero-tableau.gif) |
+| Layered Illustration Tableau | 미쿠·종이·책상을 분리하고 종이의 변화와 가림을 보여줍니다. | [GIF](examples/scene-expression-direction/media/layered-illustration-tableau.gif) |
+| Cutout Performance | 소매·다리·머리카락·머리를 분리해 팔 동작을 연출합니다. | [GIF](examples/scene-expression-direction/media/cutout-performance.gif) |
+| Chibi Interlude | 작은 SD 미쿠의 차분과 도약으로 후렴에 응답합니다. | [GIF](examples/scene-expression-direction/media/chibi-interlude.gif) |
+| Manga Panel Sequence | 미쿠의 결심, 종이별, 봉투를 서로 다른 컷에서 차례로 보여줍니다. | [GIF](examples/scene-expression-direction/media/manga-panel-sequence.gif) |
+| Kinetic Poster | 살구색·잉크색 면, 큰 星, 미쿠의 포즈가 포스터 구도를 바꿉니다. | [GIF](examples/scene-expression-direction/media/kinetic-poster.gif) |
+| Character Motion Graphics | 캐릭터 몸짓에서 별과 선이 이어져 동작의 방향을 보여줍니다. | [GIF](examples/scene-expression-direction/media/character-motion-graphics.gif) |
+| Abstract Graphic Sequence | 미쿠 없이 종이별의 접힘과 캐릭터 팔레트로 프레이즈를 표현합니다. | [GIF](examples/scene-expression-direction/media/abstract-graphic-sequence.gif) |
+| Collage Montage | 인화 사진, 찢은 종이, 경로 선과 봉투로 이동을 표현합니다. | [GIF](examples/scene-expression-direction/media/collage-montage.gif) |
+| Frame-by-frame Performance | 기존 미쿠 작화 다섯 장에 다른 노출 시간을 주고 점프와 착지를 분리합니다. | [GIF](examples/scene-expression-direction/media/frame-by-frame-performance.gif) |
+| Typography-led Scene | 두 세로줄이 글자별로 나타나 일러스트보다 먼저 읽힙니다. | [GIF](examples/scene-expression-direction/media/typography-led-scene.gif) |
+| Mixed Media Insert | 어둡게 인쇄한 애니메이션 인화와 질감 있는 종이 작화를 같은 장면에 둡니다. | [GIF](examples/scene-expression-direction/media/mixed-media-insert.gif) |
+| Multiplane World Scene | 근경 난간·미쿠·원경 바다의 속도를 달리해 별을 보내는 공간을 만듭니다. | [GIF](examples/scene-expression-direction/media/multiplane-world-scene.gif) |
+
+</details>
+
 ## 스킬별 예제 모음
 
 | Agent Skill | 사용 분야 | GIF 예제 |
@@ -30,12 +57,15 @@
 | [`multiplane-animation`](skills/multiplane-animation/SKILL.md) | 2.5D 공간, 패럴랙스, 레이어 가림, 공간 타이포그래피, 조명 | [공간 연출](examples/multiplane-animation/README.md#individual-techniques) · [조합](examples/multiplane-animation/README.md#combination-techniques) |
 | [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | 손그림·생성 이펙트, 궤적, 글린트, 파티클, 셰이더와 합성 | [VFX 갤러리](examples/animation-vfx-direction/README.md) · [개선 전후 비교](examples/animation-vfx-direction/studio/README.md) |
 | [`typography-direction`](skills/typography-direction/SKILL.md) | JIZURA 기반 한·일·영 가사 모션, 자막, 가라오케, 공간 타이포그래피 | [타이포그래피 연출](examples/typography-direction/README.md#individual-examples) · [조합](examples/typography-direction/README.md#combination-examples) |
+| [`scene-expression-direction`](skills/scene-expression-direction/SKILL.md) | 음악·서사에 맞는 장면 표현 방식 선택, 소재 설계와 숏 간 연결 | [개별 GIF 13편](examples/scene-expression-direction/README.ko.md#개별-gif-예제) · [통합 MV](examples/scene-expression-direction/README.ko.md#종이별을-너에게) |
 
 [전체 예제 색인과 에셋 출처](examples/README.md)
 
 ## Codex 설치와 호출
 
-`skills/`에서 필요한 스킬 폴더를 작업 프로젝트의 `.agents/skills/`에 복사합니다. 작화·포즈 전환·카메라·공간·시각 효과·타이포그래피를 한 흐름에서 쓰려면 여섯 폴더를 모두 복사합니다. 해당 프로젝트의 Codex 채팅에서 스킬 이름을 멘션합니다. [Codex 스킬 탐색 위치](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+`skills/`에서 필요한 스킬 폴더를 작업 프로젝트의 `.agents/skills/`에 복사합니다. 장면 표현·작화·포즈 전환·카메라·공간·시각 효과·타이포그래피를 한 흐름에서 쓰려면 일곱 폴더를 복사합니다. 해당 프로젝트의 Codex 채팅에서 스킬 이름을 멘션합니다. [Codex 스킬 탐색 위치](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+
+> $scene-expression-direction으로 조용한 벌스와 경쾌한 응답 구간을 이어줘. 종이별은 계속 알아볼 수 있게 하고, 음악 구간마다 시선을 이끄는 요소를 골라줘.
 
 > $limited-animation으로 이 캐릭터가 손을 흔드는 투명 애니메이션을 만들어줘. 눈을 깜빡일 때 몸은 유지하고, 손짓의 강세가 읽히게 해줘. RGBA PNG와 APNG로 내보내줘.
 
@@ -72,6 +102,7 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | 일러스트 기반 VFX 예제 렌더링 | PixiJS 8.21.0, PixiJS Filters 6.1.5, GLSL, GSAP 3.15.1, 지정 리비전의 JIZURA, 로컬 Chromium, Node.js 22 이상, FFmpeg를 사용합니다. PNG 에셋을 함께 제공합니다. [재현 방법과 버전](examples/animation-vfx-direction/studio/README.md#tools-and-reproduction) · [의존성 라이선스](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
 | 타이포그래피 예제 렌더링 | JIZURA v0.14.0(MIT), Node.js 22 이상, `@napi-rs/canvas` 1.2.1, FFmpeg, 리비전을 고정한 OFL 서체 네 종. [재현 방법](examples/typography-direction/README.md#reproduce-the-gifs) · [의존성 및 라이선스](skills/typography-direction/references/jizura.md#what-the-local-experiments-validate) |
 | 창문에 걸린 봄노래 렌더링 | Python, Pillow, NumPy, OpenCV, Node.js, 지정 리비전의 JIZURA, FFmpeg. [재현 방법](examples/music-videos/spring-through-the-window/README.ko.md#재현) |
+| 종이별을, 너에게 및 개별 장면 예제 렌더링 | 기존 VFX Studio 잠금 파일, 지정 리비전의 JIZURA, Chromium, Python과 NumPy, FFmpeg. [재현 방법과 실행 환경](examples/scene-expression-direction/README.md#reproduce) |
 
 스킬과 로컬 도구는 별도 유료 API, API 키, 외부 MCP 연결을 요구하지 않습니다.
 

@@ -2,7 +2,7 @@
 
 [한국어](README.ko.md)
 
-Six Agent Skills for creating anime and Vocaloid music videos from a small set of drawings. Use them together to direct character acting, pose transitions, camera, layered sets, visual effects, and lyric typography.
+Seven Agent Skills for creating anime and Vocaloid music videos from a small set of drawings. Use them together to direct character acting, pose transitions, camera, layered sets, visual effects, and lyric typography.
 
 ## Featured MV
 
@@ -20,6 +20,33 @@ A 30-second silent MV. The camera tracks right as Hatsune Miku walks behind the 
 |---|---|---|
 | [<img src="examples/music-videos/spring-through-the-window/assets/16623.png" width="250" alt="Miku behind the school corridor windows">](examples/music-videos/spring-through-the-window/assets/16623.png) | [<img src="examples/music-videos/spring-through-the-window/assets/16624.png" width="250" alt="A cat on a branch surrounded by pink leaves">](examples/music-videos/spring-through-the-window/assets/16624.png) | [<img src="examples/music-videos/spring-through-the-window/assets/16625.png" width="250" alt="Overhead view of Miku and the cat">](examples/music-videos/spring-through-the-window/assets/16625.png) |
 
+## Paper Star · scene expression MV
+
+[<img src="examples/scene-expression-direction/media/paper-star-preview.gif" width="480" alt="Miku folds and sends a paper star in a seven-shot music video">](examples/scene-expression-direction/media/paper-star.mp4)
+
+A 50-second MV builds from a blue-hour portrait to a paper collage, a short chibi dance and a dawn rooftop release. The original 120 BPM instrumental, papercraft motif and character design connect the visual changes. [Full MP4](examples/scene-expression-direction/media/paper-star.mp4) · [Shot breakdown and 13-GIF gallery](examples/scene-expression-direction/README.md) · [Reproduction](examples/scene-expression-direction/README.md#reproduce)
+
+<details>
+<summary>All 13 scene expressions</summary>
+
+| Expression | Purpose in the study | Individual preview |
+|---|---|---|
+| Single Hero Tableau | A small push and generous negative space give a quiet portrait time to read. | [GIF](examples/scene-expression-direction/media/single-hero-tableau.gif) |
+| Layered Illustration Tableau | Blue-hour depth, a separately registered Miku, real desk occlusion, and a paper key reveal. | [GIF](examples/scene-expression-direction/media/layered-illustration-tableau.gif) |
+| Cutout Performance | Independent sleeves, legs, hair and head support a precise arm gesture. | [GIF](examples/scene-expression-direction/media/cutout-performance.gif) |
+| Chibi Interlude | A small SD performer, stepped smile and one supported hop respond to the refrain. | [GIF](examples/scene-expression-direction/media/chibi-interlude.gif) |
+| Manga Panel Sequence | Read a character decision, then its object and consequence in three successive panels. | [GIF](examples/scene-expression-direction/media/manga-panel-sequence.gif) |
+| Kinetic Poster | Apricot and ink blocks, a large 星 and a cropped pose reorganize an act break. | [GIF](examples/scene-expression-direction/media/kinetic-poster.gif) |
+| Character Motion Graphics | A star and line leave the character gesture on the same cue. | [GIF](examples/scene-expression-direction/media/character-motion-graphics.gif) |
+| Abstract Graphic Sequence | Miku stays off-screen while the paper star's crease and costume colors carry the phrase. | [GIF](examples/scene-expression-direction/media/abstract-graphic-sequence.gif) |
+| Collage Montage | Prints, torn paper, tracing ink and an envelope carry the journey. | [GIF](examples/scene-expression-direction/media/collage-montage.gif) |
+| Frame-by-frame Performance | Five source exposures with held contact, an airborne key and a separated landing. | [GIF](examples/scene-expression-direction/media/frame-by-frame-performance.gif) |
+| Typography-led Scene | Two vertical lines enter glyph by glyph and outrank the illustration. | [GIF](examples/scene-expression-direction/media/typography-led-scene.gif) |
+| Mixed Media Insert | A dim anime print and textured origami steps show the imagined making of the star. | [GIF](examples/scene-expression-direction/media/mixed-media-insert.gif) |
+| Multiplane World Scene | Foreground rail, held Miku and coastal skyline travel at separate speeds while the star leaves. | [GIF](examples/scene-expression-direction/media/multiplane-world-scene.gif) |
+
+</details>
+
 ## Skill galleries
 
 | Agent Skill | Use it for | GIF examples |
@@ -30,12 +57,15 @@ A 30-second silent MV. The camera tracks right as Hatsune Miku walks behind the 
 | [`multiplane-animation`](skills/multiplane-animation/SKILL.md) | 2.5D set construction, parallax, occlusion, spatial type, and lighting | [Spatial studies](examples/multiplane-animation/README.md#individual-techniques) · [Combinations](examples/multiplane-animation/README.md#combination-techniques) |
 | [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | Drawn and generated effects, trails, glints, particles, shaders and layered compositing | [VFX gallery](examples/animation-vfx-direction/README.md) · [Before and after GIFs](examples/animation-vfx-direction/studio/README.md) |
 | [`typography-direction`](skills/typography-direction/SKILL.md) | Japanese, Korean and English lyric animation, subtitles, karaoke and spatial type with JIZURA | [Typography studies](examples/typography-direction/README.md#individual-examples) · [Combinations](examples/typography-direction/README.md#combination-examples) |
+| [`scene-expression-direction`](skills/scene-expression-direction/SKILL.md) | Choice of scene grammar, asset planning and visual continuity across a music-driven edit | [13 individual GIFs](examples/scene-expression-direction/README.md#individual-gif-gallery) · [Combined MV](examples/scene-expression-direction/README.md#paper-star) |
 
 [Example index and artwork credits](examples/README.md)
 
 ## Install in Codex
 
-Copy the skill folders you need from `skills/` into the target project's `.agents/skills/` directory. Install all six to combine drawing, pose transitions, camera direction, spatial staging, visual effects, and typography. Invoke a skill by name in a Codex chat opened from that project. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+Copy the skill folders you need from `skills/` into the target project's `.agents/skills/` directory. Install all seven for scene direction, drawing, pose transitions, camera direction, spatial staging, visual effects, and typography. Invoke a skill by name in a Codex chat opened from that project. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+
+> Use $scene-expression-direction to connect my quiet verse and upbeat reply. Keep the paper star recognizable across the style change and choose the visual lead for each phrase.
 
 > Use $limited-animation to make a transparent character greeting from my reference. Hold the body during the blink and give the wave a clear accent. Deliver RGBA PNGs and an APNG.
 
@@ -72,6 +102,7 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | Render the illustrated VFX studies | PixiJS 8.21.0, PixiJS Filters 6.1.5, GLSL, GSAP 3.15.1, pinned JIZURA, local Chromium, Node.js 22+ and FFmpeg. PNG assets are included. [Reproduction and versions](examples/animation-vfx-direction/studio/README.md#tools-and-reproduction) · [Dependency licenses](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
 | Render the typography studies | JIZURA v0.14.0 (MIT), Node.js 22+, `@napi-rs/canvas` 1.2.1, FFmpeg, and four pinned OFL fonts. [Reproduction steps](examples/typography-direction/README.md#reproduce-the-gifs) · [Dependencies and licenses](skills/typography-direction/references/jizura.md#what-the-local-experiments-validate) |
 | Render Spring Through the Window | Python, Pillow, NumPy, OpenCV, Node.js, pinned JIZURA, and FFmpeg. [Reproduction steps](examples/music-videos/spring-through-the-window/README.md#reproduce) |
+| Render Paper Star and the scene-expression studies | Existing VFX Studio npm lockfile, pinned JIZURA, Chromium, Python with NumPy, and FFmpeg. [Reproduction and versions](examples/scene-expression-direction/README.md#reproduce) |
 
 The packaged skills and scripts require no separate paid API, API key, or external MCP connection.
 
