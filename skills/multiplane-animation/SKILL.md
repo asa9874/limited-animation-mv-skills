@@ -34,5 +34,6 @@ Use the project's available renderer, compositor, or editor. Let the shot determ
 | `camera-direction` | Viewpoint, camera path, focal length and target, shot timing, and cut continuity | Camera and focus curves, frame and shot bounds, and intended screen direction |
 | `multiplane-animation` | Scene planes, proxies, clean surfaces, depth and orientation, inter-layer occlusion and spatial effects | World positions and light/shadow response, disocclusion coverage, projection and alpha checks |
 | `animation-vfx-direction` | Effect appearance, emission and timing, screen-space effects, and optical accents | Shared receiver mattes, projected anchors, layer occlusion and effect visibility across the shot |
+| `typography-direction` | Language, composition, timing, legibility, and readable type textures | Surface orientation, camera limits, face and sign occlusion, and separate caption tracks |
 
 Preserve the authored action and camera decisions. For example, build the floor and card geometry around the approved camera path. If a requested move exposes unsupported sides or unpainted areas, adjust the depth representation, request more art where useful, or propose a smaller move. Check the same cast-shadow root and support point in the camera at the first and last usable frames.

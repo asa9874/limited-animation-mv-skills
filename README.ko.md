@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-적은 수의 작화로 표현력 있는 캐릭터 애니메이션을 만드는 다섯 가지 Agent Skill입니다. 캐릭터 루프와 일본 애니메이션·보컬로이드 MV에 필요한 작화, 포즈 전환, 카메라, 2.5D 공간, 시각 효과를 설계합니다.
+적은 수의 작화로 표현력 있는 캐릭터 애니메이션을 만드는 여섯 가지 Agent Skill입니다. 캐릭터 루프와 일본 애니메이션·보컬로이드 MV에 필요한 작화, 포즈 전환, 카메라, 2.5D 공간, 시각 효과, 타이포그래피를 설계합니다.
 
 | 스킬 | 쓰는 상황 | 결과물 |
 |---|---|---|
@@ -11,6 +11,7 @@
 | [`camera-direction`](skills/camera-direction/SKILL.md) | 숏 크기·앵글, 구도, 동적 카메라, 패럴랙스, 렌즈·초점, 타이밍과 숏 연속성 | 카메라 연출안과 별도로 재현 가능한 16:9 시연 |
 | [`multiplane-animation`](skills/multiplane-animation/SKILL.md) | 2.5D 세트 구축, 일러스트 투영, 3D 카드, 가림, 공간 타이포, 깊이맵과 조명 | 공간과 레이어 설계, 재현 가능한 16:9 시연 |
 | [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | 임팩트 프레임, 손그림·만화 이펙트, 잔상과 궤적, 그래픽, 조명, 왜곡과 리듬 합성 | 이펙트 큐와 레이어 설계, 재현 가능한 16:9 시연 |
+| [`typography-direction`](skills/typography-direction/SKILL.md) | JIZURA 기반 일본어·한국어·영어 레터링, 가사 모션, 자막, 가라오케, 공간 타이포 | 문자 배치와 큐 설계, 재현 가능한 16:9 시연 |
 
 ## 제작 예제
 
@@ -66,6 +67,14 @@ GIF는 무음 미리보기입니다. 연결된 MP4에는 스테레오 효과음�
 
 [개별 GIF 8개, 조합 GIF 2개, 소스 코드와 렌더링 재현 방법](examples/animation-vfx-direction/README.md)
 
+### 16:9 타이포그래피 예제
+
+| 일본어 세로쓰기 | 한국어 가라오케 | 멀티플레인 카메라 + 공간 타이포 |
+|---|---|---|
+| <img src="examples/typography-direction/vertical-verse.gif" width="220" alt="달빛 무대 위 일본어 세로쓰기 가사"> | <img src="examples/typography-direction/caption-karaoke.gif" width="220" alt="고정된 영문 번역 위로 색이 차오르는 한국어 가사"> | <img src="examples/typography-direction/combinations/type-on-stage.gif" width="220" alt="미쿠 뒤의 멀티플레인 무대에 붙은 일본어와 영어 간판"> |
+
+[개별 GIF 8개, 조합 GIF 2개, 소스 코드와 렌더링 재현 방법](examples/typography-direction/README.md)
+
 ### 리미티드 애니메이션 루프
 
 | 캐릭터 춤 | 펠트 나방 날갯짓 |
@@ -84,7 +93,7 @@ GIF는 무음 미리보기입니다. 연결된 MP4에는 스테레오 효과음�
 
 ## Codex 설치와 호출
 
-`skills/`에서 필요한 스킬 폴더를 작업 프로젝트의 `.agents/skills/`에 복사합니다. 작화·포즈 전환·카메라·공간·시각 효과를 한 흐름에서 쓰려면 다섯 폴더를 모두 복사합니다. 해당 프로젝트의 Codex 채팅에서 스킬 이름을 멘션합니다. [Codex 스킬 탐색 위치](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+`skills/`에서 필요한 스킬 폴더를 작업 프로젝트의 `.agents/skills/`에 복사합니다. 작화·포즈 전환·카메라·공간·시각 효과·타이포그래피를 한 흐름에서 쓰려면 여섯 폴더를 모두 복사합니다. 해당 프로젝트의 Codex 채팅에서 스킬 이름을 멘션합니다. [Codex 스킬 탐색 위치](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
 > $limited-animation으로 이 캐릭터가 손을 흔드는 투명 애니메이션을 만들어줘. 눈을 깜빡일 때 몸은 유지하고, 손짓의 강세가 읽히게 해줘. RGBA PNG와 APNG로 내보내줘.
 
@@ -97,6 +106,8 @@ GIF는 무음 미리보기입니다. 연결된 MP4에는 스테레오 효과음�
 > $multiplane-animation으로 이 작화에 맞는 16:9 무대를 구성해줘. 아치가 캐릭터 주변을 스쳐 지나가게 하고 가사는 무대 안 캐릭터 뒤에 배치해줘. 마지막 포즈에 맞춰 바닥 조명을 밝혀줘.
 
 > $animation-vfx-direction으로 후렴의 착지에 작은 손그림 물보라를 넣어줘. 얼굴과 가사는 잘 읽히게 두고, 물방울과 바닥 물결은 서로 다른 타이밍으로 정리해줘.
+
+> $typography-direction으로 캐릭터 뒤 창문에 일본어 세로쓰기 가사를 배치해줘. 카메라가 옆으로 움직일 때 드러나게 하고, 한국어 번역은 화면 하단에서 안정적으로 읽히게 해줘.
 
 ## 로컬 도구 실행
 
@@ -116,6 +127,7 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | 카메라 예제 렌더링 | Python 3.10 이상, Pillow 12, FFmpeg. [재현 방법](examples/camera-direction/README.md) |
 | 멀티플레인 예제 렌더링 | Python 3.10 이상, Pillow, NumPy, FFmpeg. [재현 방법](examples/multiplane-animation/README.md) |
 | VFX 예제 렌더링 | Node.js 22 이상, `@napi-rs/canvas` 1.2.1, FFmpeg. **Manga Focus**와 **Graphic Rhythm**은 특정 리비전의 JIZURA(MIT)도 사용합니다. [재현 방법](examples/animation-vfx-direction/README.md#reproduce-the-gifs) · [의존성 라이선스](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
+| 타이포그래피 예제 렌더링 | JIZURA v0.14.0(MIT), Node.js 22 이상, `@napi-rs/canvas` 1.2.1, FFmpeg, 리비전을 고정한 OFL 서체 네 종. [재현 방법](examples/typography-direction/README.md#reproduce-the-gifs) · [의존성 및 라이선스](skills/typography-direction/references/jizura.md#what-the-local-experiments-validate) |
 
 스킬과 로컬 도구는 별도 유료 API, API 키, 외부 MCP 연결을 요구하지 않습니다.
 
@@ -131,7 +143,8 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | 프레이밍, 카메라 움직임, 렌즈·초점, 숏 연속성 | [카메라 연출 스킬과 가이드](skills/camera-direction/SKILL.md) |
 | 공간 구성, 깊이와 가림, 2.5D 효과 | [멀티플레인 애니메이션 스킬과 가이드](skills/multiplane-animation/SKILL.md) |
 | 손그림 FX, 리듬, 합성, 구현 도구 선택 | [애니메이션 VFX 연출 스킬과 가이드](skills/animation-vfx-direction/SKILL.md) |
-| 조사와 출처 | [리미티드 애니메이션](skills/limited-animation/references/research.md) · [포즈 전환](skills/pose-transition-direction/references/research.md) · [카메라 연출](skills/camera-direction/references/research.md) · [멀티플레인 애니메이션](skills/multiplane-animation/references/research.md) · [애니메이션 VFX](skills/animation-vfx-direction/references/research.md) |
+| 가사 모션, 자막, 다국어 조판, JIZURA 구현 | [타이포그래피 연출 스킬과 가이드](skills/typography-direction/SKILL.md) |
+| 조사와 출처 | [리미티드 애니메이션](skills/limited-animation/references/research.md) · [포즈 전환](skills/pose-transition-direction/references/research.md) · [카메라 연출](skills/camera-direction/references/research.md) · [멀티플레인 애니메이션](skills/multiplane-animation/references/research.md) · [애니메이션 VFX](skills/animation-vfx-direction/references/research.md) · [타이포그래피](skills/typography-direction/references/research.md) |
 
 ## 라이선스
 

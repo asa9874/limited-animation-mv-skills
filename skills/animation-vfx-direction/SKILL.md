@@ -31,6 +31,7 @@ Give the effect a dramatic job. It can make weight or direction readable, show t
 | `pose-transition-direction` | Movement and pose-change cues, contact, recoil, and transition structure | Swap time, contact point, movement direction, duration of any required coverage |
 | `camera-direction` | Shot framing and movement, lens and edit continuity | Shared view at each sample, camera motion, crop margin, screen direction and cut boundaries |
 | `multiplane-animation` | World depth, coordinate transforms, surfaces, and scene occlusion | World anchors, masked receivers, visibility/depth passes, and light context |
+| `typography-direction` | Lyric and subtitle reading, expressive lettering, and clean type or glyph mattes | Reading holds, approved copy, glyph alpha, and projected protection for captions |
 | `animation-vfx-direction` | Effect appearance, timing, optical treatment, graphics, and VFX layers | Shape keys, emission and falloff, compositing passes, readable cue and QA |
 
 When a smear replaces the character silhouette, request or direct that drawing with the acting pass. When an effect trails a point in space, attach it to the actor or world and project the shared path. A screen-space transition has its own matte and must cover both sides of the actual pose swap if it is meant to conceal it.

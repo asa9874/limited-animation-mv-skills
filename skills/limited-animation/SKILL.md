@@ -32,3 +32,5 @@ When working with `camera-direction`, hand over cel IDs, exposure timings, sourc
 When working with `multiplane-animation`, deliver registered RGBA cels, separated moving parts where needed, and the support point or authored lift for each drawing. The spatial pass places those assets on the set and resolves occlusion and contact shadows.
 
 When working with `animation-vfx-direction`, share replacement smear cels, silhouette and pivot guides, and the frames of contact or release. Keep overlay ink, trails, or composited lighting on separately controlled effects passes.
+
+When working with `typography-direction`, share the registered cel alpha and protected face and gesture regions so letters can pass behind the acting without obscuring essential information.

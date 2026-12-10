@@ -1,0 +1,7 @@
+{
+  "name": "typography-direction-studies",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "dependencies": { "@napi-rs/canvas": "1.2.1" }
+}
