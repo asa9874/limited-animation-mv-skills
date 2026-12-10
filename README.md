@@ -11,7 +11,7 @@ Two Agent Skills for making expressive 2D character animation from a small set o
 
 ## Examples
 
-### One set of five poses, three MV edits
+### One set of five poses, nine MV techniques
 
 | Soft Spring | Ribbon Reveal | Beat Pop |
 |---|---|---|
@@ -19,7 +19,24 @@ Two Agent Skills for making expressive 2D character animation from a small set o
 | Grounded compression, gentle recoil, and delayed hair movement. | A ribbon covers two pose swaps. The jump and landing stay visible. | Pose changes follow a beat grid, with the strongest accent on the final pose. |
 | [60 fps MP4 with sound](examples/pose-transitions/soft-spring-60fps.mp4) | [60 fps MP4 with sound](examples/pose-transitions/ribbon-reveal-60fps.mp4) | [60 fps MP4 with sound](examples/pose-transitions/beat-pop-60fps.mp4) |
 
-The GIFs are silent previews. The MP4s include stereo effects. [Transition timing and verification](examples/README.md#mv-transitions)
+| Directional Smear | Panel Relay | 2.5D Multiplane |
+|---|---|---|
+| <img src="examples/pose-transitions/directional-smear.gif" width="210" alt="Directional Smear using short colored silhouette trails"> | <img src="examples/pose-transitions/panel-relay.gif" width="210" alt="Panel Relay with one illustrated panel sliding into the next"> | <img src="examples/pose-transitions/multiplane.gif" width="210" alt="2.5D Multiplane with foreground and background depth"> |
+| Short colored trails carry the pose along its direction of travel. | Separate illustrated panels pass focus from one pose to the next. | Near and far layers move at different speeds around a grounded character. |
+
+| Lighting Cue | Typography | Motif Morph |
+|---|---|---|
+| <img src="examples/pose-transitions/lighting-cue.gif" width="210" alt="A spotlight moves across the character and stage"> | <img src="examples/pose-transitions/typography.gif" width="210" alt="Animated Korean cue words accompany the changing poses"> | <img src="examples/pose-transitions/motif-morph.gif" width="210" alt="A recurring graphic changes between a cross, heart and star"> |
+| A stage light changes how each pose reads. | Short authored words accent the gestures. | A cross changes to a heart, a star, and back to a cross. |
+
+The GIFs are silent previews. The linked MP4s include stereo effects. [Technique recipes](skills/pose-transition-direction/references/transition-techniques.md) · [Example timings and verification](examples/README.md#mv-transitions)
+
+### Combination examples
+
+| 2.5D Multiplane + Lighting Cue |
+|---|
+| <img src="examples/pose-transitions/combinations/multiplane-lighting-cue.gif" width="210" alt="A camera moves through layered stage elements while the spotlight tracks the character"> |
+| The camera opens up the stage while the light guides attention to each pose and its contact with the floor. |
 
 ### Limited animation loops
 
@@ -33,7 +50,7 @@ The GIFs are silent previews. The MP4s include stereo effects. [Transition timin
 | Zundamon | Hatsune Miku |
 |---|---|
 | <img src="examples/references/dance-reference.png" width="150" alt="Imagen-generated Zundamon reference with pod-shaped ears and a curled tail"> | <img src="examples/references/pose-transition-reference.png" width="180" alt="Imagen-generated Hatsune Miku reference with teal twin-tails on a pink background"> |
-| Reference for the four dance poses. [Input PNG](examples/references/dance-reference.png) | Reference for the five poses shared by Soft Spring, Ribbon Reveal, and Beat Pop. [Input PNG](examples/references/pose-transition-reference.png) |
+| Reference for the four dance poses. [Input PNG](examples/references/dance-reference.png) | Reference for the five poses shared across the individual and combination examples. [Input PNG](examples/references/pose-transition-reference.png) |
 
 The repository owner generated both reference images with Google Imagen. The felt moth was generated from a text description. [Example notes](examples/README.md)
 
@@ -44,6 +61,8 @@ Copy either skill folder from `skills/` into the target project's `.agents/skill
 > Use $limited-animation to make a transparent character greeting from my reference. Hold the body during the blink and give the wave a clear accent. Deliver RGBA PNGs and an APNG.
 
 > Use $pose-transition-direction to edit my five drawings for the chorus at 60 fps. Put the first pose change on frame 48, show the jump and landing clearly, and let the hair settle after contact.
+
+> Use $pose-transition-direction with 2.5D Multiplane and Lighting Cue. Give the foreground and background separate depths and keep the floor pool and contact shadow aligned as the camera moves.
 
 ## Run the local tools
 
@@ -70,7 +89,8 @@ The packaged skills and scripts require no separate paid API, API key, or extern
 | Pose direction and timing | [Motion direction](skills/limited-animation/references/motion.md) |
 | Consistent character art and transparency | [Image direction](skills/limited-animation/references/image-direction.md) |
 | Exposure sheet and encoding checks | [Export tool and JSON manifest](skills/limited-animation/references/tools.md) |
-| Eight MV transition techniques | [Motion playbook](skills/pose-transition-direction/references/motion-playbook.md) |
+| Pose-transition treatments and combinations | [Technique recipes](skills/pose-transition-direction/references/transition-techniques.md) |
+| Timing, deformation, and spring curves | [Motion playbook](skills/pose-transition-direction/references/motion-playbook.md) |
 | Production research and sources | [Limited animation](skills/limited-animation/references/research.md) · [Pose transitions](skills/pose-transition-direction/references/research.md) |
 
 ## License

@@ -1,6 +1,6 @@
 ---
 name: pose-transition-direction
-description: Direct and QA expressive pose swaps and light elastic motion for anime, Vocaloid and character-led MV edits. Use for awkward pose changes, cute bounce, squash and stretch, anticipation, settle, follow-through, spring easing, graphic wipes or beat-synced pop transitions in held drawings and isolated 2D character cels.
+description: Direct and validate pose transitions for anime, Vocaloid and character-led MVs. Use for Soft Spring, Ribbon Reveal, Beat Pop, Directional Smear, Panel Relay, 2.5D Multiplane, Lighting Cue, Typography, Motif Morph, and combinations of these techniques on held drawings or isolated 2D character cels.
 ---
 
 # Pose Transition Direction
@@ -16,6 +16,22 @@ Watch the previous clip with and without sound. Inspect the last outgoing drawin
 For each change record absolute cue time or frame; outgoing and incoming drawing IDs; lead action; pivot and contact state; swap frame; path or curve; trailing element; final hold; sound cue. Use the song's beat map, lyric onset, or pickup when supplied. A cue can belong to a sharp cut, a landing or a graphic reveal. Establish which event owns the cue. Preserve enough quiet time for the viewer to read the pose.
 
 ## 3. Pick the technique for the change
+
+Use the named entry when the user specifies a technique. Treat each entry as an independently usable treatment. When the edit calls for a combination, assign a distinct role to each technique and share the same contact, camera, and cue references. Choose the compositor and delivery format from the project and available tools.
+
+| Technique | What carries the change |
+|---|---|
+| [Soft Spring](references/transition-techniques.md#soft-spring) | Grounded compression, damped recoil, and delayed soft parts |
+| [Ribbon Reveal](references/transition-techniques.md#ribbon-reveal) | A front ribbon that covers the pose swap |
+| [Beat Pop](references/transition-techniques.md#beat-pop) | A cut at a musical cue with a concise graphic accent |
+| [Directional Smear](references/transition-techniques.md#directional-smear) | A short silhouette trail or designed smear following the movement |
+| [Panel Relay](references/transition-techniques.md#panel-relay) | Separate illustrated panels that exchange the viewer's focus |
+| [2.5D Multiplane](references/transition-techniques.md#25d-multiplane) | Foreground and background parallax around a supported character |
+| [Lighting Cue](references/transition-techniques.md#lighting-cue) | A change in light direction, character treatment, and floor shadows |
+| [Typography](references/transition-techniques.md#typography) | Text placement and motion timed to speech, lyrics, or authored cues |
+| [Motif Morph](references/transition-techniques.md#motif-morph) | A recurring graphic mark that changes shape with the action |
+
+For the worked combination and the checks for layering the techniques, read [technique combinations](references/transition-techniques.md#technique-combinations).
 
 - For neighboring gestures, align a stable landmark and move the relevant channel. An eye, hand, collar or sole can carry the continuity.
 - For large silhouette changes, use a clear accent cut or a short graphic occlusion. Align the visual focus across the transition. A front wipe needs to cover the changing region when the drawing swaps, across both silhouettes.

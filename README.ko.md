@@ -11,7 +11,7 @@
 
 ## 제작 예제
 
-### 같은 다섯 작화로 만든 세 가지 MV 전환
+### 같은 다섯 작화로 만든 아홉 가지 MV 전환
 
 | Soft Spring | Ribbon Reveal | Beat Pop |
 |---|---|---|
@@ -19,7 +19,24 @@
 | 발을 기준으로 몸이 눌렸다 복귀하고 머리끝이 늦게 반응합니다. | 두 번의 포즈 교체는 리본으로 가리고 점프와 착지는 보여줍니다. | 박에 맞춰 포즈를 교체하고 마지막 양손 브이에 가장 큰 강세를 줍니다. |
 | [효과음 포함 60fps MP4](examples/pose-transitions/soft-spring-60fps.mp4) | [효과음 포함 60fps MP4](examples/pose-transitions/ribbon-reveal-60fps.mp4) | [효과음 포함 60fps MP4](examples/pose-transitions/beat-pop-60fps.mp4) |
 
-GIF는 무음 미리보기입니다. MP4에는 스테레오 효과음이 들어 있습니다. [전환 타이밍과 검증 기록](examples/README.md#mv-transitions)
+| Directional Smear | Panel Relay | 2.5D 멀티플레인 |
+|---|---|---|
+| <img src="examples/pose-transitions/directional-smear.gif" width="210" alt="짧은 색 잔상으로 진행 방향을 보여주는 Directional Smear"> | <img src="examples/pose-transitions/panel-relay.gif" width="210" alt="만화 패널이 밀려오며 다음 포즈로 넘어가는 Panel Relay"> | <img src="examples/pose-transitions/multiplane.gif" width="210" alt="전경과 후경이 다른 속도로 움직이는 2.5D 무대"> |
+| 포즈를 바꿀 때 색 잔상으로 움직임의 방향을 보여줍니다. | 양쪽 패널을 잠깐 함께 보여주며 시선을 다음 포즈로 넘깁니다. | 전경과 후경의 움직임 차이로 공간감을 만듭니다. |
+
+| 조명 큐 | 타이포그래피 | 반복 모티프의 형태 변형 |
+|---|---|---|
+| <img src="examples/pose-transitions/lighting-cue.gif" width="210" alt="캐릭터와 바닥 위를 조명이 지나가며 포즈를 드러내는 장면"> | <img src="examples/pose-transitions/typography.gif" width="210" alt="포즈에 맞춰 한글 문구가 나타나는 타이포그래피 장면"> | <img src="examples/pose-transitions/motif-morph.gif" width="210" alt="십자와 하트, 별을 오가는 그래픽 형태 변형"> |
+| 빛의 방향과 밝기로 포즈마다 다른 분위기를 줍니다. | 몸짓에 맞춰 짧은 창작 문구를 움직입니다. | 십자가 하트와 별을 거쳐 다시 십자로 돌아옵니다. |
+
+GIF는 무음 미리보기입니다. 연결된 MP4에는 스테레오 효과음이 들어 있습니다. [기법별 제작 가이드](skills/pose-transition-direction/references/transition-techniques.md) · [전환 타이밍과 검증 기록](examples/README.md#mv-transitions)
+
+### 조합 예제
+
+| 2.5D 무대 + 조명 큐 |
+|---|
+| <img src="examples/pose-transitions/combinations/multiplane-lighting-cue.gif" width="210" alt="카메라로 무대 공간을 열면서 조명으로 포즈를 강조하는 조합"> |
+| 카메라가 무대의 깊이를 보여주고, 조명이 포즈와 바닥 접점에 시선을 모읍니다. |
 
 ### 리미티드 애니메이션 루프
 
@@ -33,7 +50,7 @@ GIF는 무음 미리보기입니다. MP4에는 스테레오 효과음이 들어 
 | 즌다몬 | 하츠네 미쿠 |
 |---|---|
 | <img src="examples/references/dance-reference.png" width="150" alt="Imagen으로 생성한 완두콩 모양 귀와 말린 꼬리의 즌다몬 레퍼런스"> | <img src="examples/references/pose-transition-reference.png" width="180" alt="Imagen으로 생성한 분홍 배경과 청록색 트윈테일의 하츠네 미쿠 레퍼런스"> |
-| 춤 포즈 네 장의 레퍼런스. [입력 PNG](examples/references/dance-reference.png) | Soft Spring, Ribbon Reveal, Beat Pop에 공통으로 쓰인 다섯 포즈의 레퍼런스. [입력 PNG](examples/references/pose-transition-reference.png) |
+| 춤 포즈 네 장의 레퍼런스. [입력 PNG](examples/references/dance-reference.png) | 개별·조합 전환 예제에 공통으로 쓰인 다섯 포즈의 레퍼런스. [입력 PNG](examples/references/pose-transition-reference.png) |
 
 두 레퍼런스는 저장소 운영자가 Google Imagen으로 생성했습니다. 펠트 나방은 텍스트 설명으로 생성했습니다. [예제 제작 기록](examples/README.md)
 
@@ -44,6 +61,8 @@ GIF는 무음 미리보기입니다. MP4에는 스테레오 효과음이 들어 
 > $limited-animation으로 이 캐릭터가 손을 흔드는 투명 애니메이션을 만들어줘. 눈을 깜빡일 때 몸은 유지하고, 손짓의 강세가 읽히게 해줘. RGBA PNG와 APNG로 내보내줘.
 
 > $pose-transition-direction으로 이 다섯 장을 후렴에 맞춰 60fps로 편집해줘. 첫 전환은 48프레임에 두고, 점프와 착지가 읽히게 해줘. 착지한 뒤 머리카락이 늦게 정착하게 해줘.
+
+> $pose-transition-direction으로 2.5D 멀티플레인과 조명 큐를 조합해줘. 전경과 후경의 깊이를 달리하고, 카메라가 움직일 때도 바닥 조명과 접지 그림자가 이어지게 해줘.
 
 ## 로컬 도구 실행
 
@@ -70,7 +89,8 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | 포즈 설계와 노출 타이밍 | [모션 연출](skills/limited-animation/references/motion.md) |
 | 작화 일관성과 투명 배경 | [이미지 생성 가이드](skills/limited-animation/references/image-direction.md) |
 | 노출표와 인코딩 검증 | [도구와 JSON 명세](skills/limited-animation/references/tools.md) |
-| MV 전환 8가지 기법 | [모션 제작 가이드](skills/pose-transition-direction/references/motion-playbook.md) |
+| MV 전환 기본 기법과 조합 | [기법별 제작 가이드](skills/pose-transition-direction/references/transition-techniques.md) |
+| 노출 타이밍, 변형, 스프링 곡선 | [모션 제작 가이드](skills/pose-transition-direction/references/motion-playbook.md) |
 | 조사와 출처 | [리미티드 애니메이션](skills/limited-animation/references/research.md) · [포즈 전환](skills/pose-transition-direction/references/research.md) |
 
 ## 라이선스
