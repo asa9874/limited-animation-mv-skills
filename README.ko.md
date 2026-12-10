@@ -113,6 +113,9 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | 작화 생성 | 실행 환경의 내장 이미지 생성기, 기존에 설치한 로컬 생성기, 또는 보유 작화를 사용합니다. |
 | PNG·GIF·APNG 조립 | Python 3.10 이상과 Pillow 12. 입력과 라이브러리가 준비되면 오프라인으로 실행됩니다. |
 | 스프링 오프셋 계산 | Python 3.10 이상과 표준 라이브러리. |
+| 카메라 예제 렌더링 | Python 3.10 이상, Pillow 12, FFmpeg. [재현 방법](examples/camera-direction/README.md) |
+| 멀티플레인 예제 렌더링 | Python 3.10 이상, Pillow, NumPy, FFmpeg. [재현 방법](examples/multiplane-animation/README.md) |
+| VFX 예제 렌더링 | Node.js 22 이상, `@napi-rs/canvas` 1.2.1, FFmpeg. **Manga Focus**와 **Graphic Rhythm**은 특정 리비전의 JIZURA(MIT)도 사용합니다. [재현 방법](examples/animation-vfx-direction/README.md#reproduce-the-gifs) · [의존성 라이선스](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
 
 스킬과 로컬 도구는 별도 유료 API, API 키, 외부 MCP 연결을 요구하지 않습니다.
 

@@ -113,6 +113,9 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | Generate drawings | The host's built-in image generator, your own local generator, or supplied drawings. |
 | Register and export PNG, GIF, or APNG | Python 3.10+ and Pillow 12. The exporter runs offline with its inputs and dependency available locally. |
 | Sample spring offsets | Python 3.10+ and its standard library. |
+| Render the camera studies | Python 3.10+, Pillow 12, and FFmpeg. [Reproduction steps](examples/camera-direction/README.md) |
+| Render the multiplane studies | Python 3.10+, Pillow, NumPy, and FFmpeg. [Reproduction steps](examples/multiplane-animation/README.md) |
+| Render the VFX studies | Node.js 22+, `@napi-rs/canvas` 1.2.1, and FFmpeg. Manga Focus and Graphic Rhythm also use a pinned JIZURA checkout (MIT). [Reproduction steps](examples/animation-vfx-direction/README.md#reproduce-the-gifs) · [Dependency licenses](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
 
 The packaged skills and scripts require no separate paid API, API key, or external MCP connection.
 
