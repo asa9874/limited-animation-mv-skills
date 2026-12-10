@@ -48,7 +48,7 @@ async function serve() {
     ['/parts.js',['text/javascript',sources.join('\n;\n')]],
     ['/scene.js',['text/javascript',bundle.outputFiles[0].contents]],
   ]);
-  const artFiles=['hero.png','dawn.png','post.png','rooftop.png','paper-atlas.png','miku-parts.png'];
+  const artFiles=['hero.png','dawn.png','post.png','rooftop.png','paper-atlas.png'];
   const cels=['wink','heart','cheek','hop','peace'].map((k,i)=>`pose-0${i+1}-${k}.png`);
   const local=artFiles.map(name=>[name,join(here,'assets',name),'image/png']);
   const shared=cels.map(name=>[name,join(here,'../camera-direction/cels',name),'image/png']);

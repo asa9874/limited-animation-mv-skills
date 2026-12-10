@@ -31,10 +31,10 @@ A 50-second MV builds from a blue-hour portrait to a paper collage, a short chib
 
 | Expression | Purpose in the study | Individual preview |
 |---|---|---|
-| Single Hero Tableau | A small push and generous negative space give a quiet portrait time to read. | [GIF](examples/scene-expression-direction/media/single-hero-tableau.gif) |
+| Single Hero Tableau | A still illustration gives the portrait and lyric room to read. | [GIF](examples/scene-expression-direction/media/single-hero-tableau.gif) |
 | Layered Illustration Tableau | Blue-hour depth, a separately registered Miku, real desk occlusion, and a paper key reveal. | [GIF](examples/scene-expression-direction/media/layered-illustration-tableau.gif) |
-| Cutout Performance | Independent sleeves, legs, hair and head support a precise arm gesture. | [GIF](examples/scene-expression-direction/media/cutout-performance.gif) |
-| Chibi Interlude | A small SD performer, stepped smile and one supported hop respond to the refrain. | [GIF](examples/scene-expression-direction/media/chibi-interlude.gif) |
+| Cutout Performance | The envelope flap opens and the paper star slips behind its front layer. | [GIF](examples/scene-expression-direction/media/cutout-performance.gif) |
+| Chibi Interlude | Complete SD drawings show an anticipation, hop and held landing. | [GIF](examples/scene-expression-direction/media/chibi-interlude.gif) |
 | Manga Panel Sequence | Read a character decision, then its object and consequence in three successive panels. | [GIF](examples/scene-expression-direction/media/manga-panel-sequence.gif) |
 | Kinetic Poster | Apricot and ink blocks, a large 星 and a cropped pose reorganize an act break. | [GIF](examples/scene-expression-direction/media/kinetic-poster.gif) |
 | Character Motion Graphics | A star and line leave the character gesture on the same cue. | [GIF](examples/scene-expression-direction/media/character-motion-graphics.gif) |

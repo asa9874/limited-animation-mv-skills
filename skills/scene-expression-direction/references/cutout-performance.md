@@ -2,16 +2,16 @@
 
 ## Look, purpose and music
 
-A repeating groove, spoken phrase, rhythmic arm motif or small dance suits hinged parts. Make clear which limb acts and which supports the torso. Plan a readable silhouette and keep costume accents and joints aligned with the base palette.
+A clear hinge or mechanical action suits cutout performance. An envelope flap, paper puppet or sign can carry an answer to a musical cue. An already designed puppet can use the same approach when its joints are part of the intended silhouette.
 
 ## Plan and prepare the art
 
-Prepare a neutral reference and transparent head, bangs, back hair, torso, near and far arms, hands, legs and any held prop that must move separately. Keep underlap behind seams, front/back order, scale, pivots and spare replacement hands or mouth shapes. A generator can supply a neutral parts sheet with large gutters and a separate pose guide. Measure the fitted pivots and repair seams after assembly.
+Prepare transparent pieces with room for overlap at the hinge. For the envelope, keep the flap, moving insert and front face on separate layers. Use a complete SD drawing for the surrounding character. Measure the hinge from the actual artwork, and check edge alignment when the pieces return to rest.
 
 ## Animate and implement
 
-Block support and counterweight before animating joints. Lead with the torso or shoulder; follow with sleeve and hair. Hold key accent shapes. A small Pixi container hierarchy and paused GSAP timeline are enough for simple joints. Consider Rive or a licensed skeletal tool if deformation is essential. Use a redrawn cel for a crossing or turn the rig cannot depict.
+Block the support before moving the hinged piece. Hold the opened position, then move the insert behind the front face while the flap waits. Pixi sprites on measured pivots and a paused GSAP timeline suffice for a simple prop. A purpose-built puppet with continuous deformation may use an existing rig runtime. Use a redrawn cel when the cutout geometry loses the required silhouette.
 
 ## Combine and review
 
-Give the same rig SD proportions for a Chibi Interlude or carry a hand cue into character graphics. Test first and last pose, extreme joints, silhouette, overlap, knee direction and foot drift. Watch for exposed seams, rubber-arm uniformity and unchecked pivot rotation.
+Use the moving prop to answer a held Chibi Interlude drawing or to cue the next cut in Character Motion Graphics. Advance the animation frame by frame around the overlap. Check the pivot, the held character's silhouette and the silhouette of the assembled prop for gaps or shifting joins.

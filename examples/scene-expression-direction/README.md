@@ -12,11 +12,11 @@ An original instrumental edit with Japanese on-screen lines. At an observatory b
 
 | Time | Scene expression | What changes |
 |---|---|---|
-| 00–08 | Single Hero Tableau | A close drawing carries the quiet opening. The first piano and bell figure leaves time for the gaze and the on-screen line. |
+| 00–08 | Single Hero Tableau | A fixed illustration carries the quiet opening. The first piano and bell figure leaves time for the gaze and the on-screen line. |
 | 08–16 | Layered Illustration Tableau | The star begins as paper. The same window geometry recurs at a wider scale and the painted desktop covers the placed cel. |
 | 16–22 | Manga Panel Sequence | The edit gives the decision, the star and the envelope distinct regions. The panels resolve in reading order. |
 | 22–26 | Collage Montage | The music drops back. Prints and the mail seal make a route across the sea. |
-| 26–34 | Chibi Interlude | The full instrumental groove arrives. An articulated chibi answers in a short hop and held smile. |
+| 26–34 | Chibi Interlude | The full groove arrives. Miku answers with complete chibi drawings, a single hop and a held landing. |
 | 34–44 | Multiplane World Scene | The receiver shifts from desktop to rooftop. The sky opens, the rail crosses at near depth, and the paper star leaves. |
 | 44–50 | Single Hero Tableau | A matched dawn drawing reconnects the window and gaze. The star has left her hands. The instrumental strips back, then resolves. |
 
@@ -26,10 +26,10 @@ Each study is four seconds in 16:9. The animated tests share the existing Miku c
 
 | Expression | GIF | Purpose |
 |---|---|---|
-| [Single Hero Tableau](../../skills/scene-expression-direction/references/single-hero-tableau.md) | <img src="media/single-hero-tableau.gif" width="245" alt="Single Hero Tableau preview"> | Quiet portrait and negative space; a small push gives the promise room to read. |
+| [Single Hero Tableau](../../skills/scene-expression-direction/references/single-hero-tableau.md) | <img src="media/single-hero-tableau.gif" width="245" alt="Single Hero Tableau preview"> | The portrait holds at a fixed crop as the lyric enters in the negative space. |
 | [Layered Illustration Tableau](../../skills/scene-expression-direction/references/layered-illustration-tableau.md) | <img src="media/layered-illustration-tableau.gif" width="245" alt="Layered Illustration Tableau preview"> | Blue-hour depth, a separately registered Miku, real desk occlusion, and a paper key reveal. |
-| [Cutout Performance](../../skills/scene-expression-direction/references/cutout-performance.md) | <img src="media/cutout-performance.gif" width="245" alt="Cutout Performance preview"> | Independent sleeves, legs, hair and head support a precise arm gesture. |
-| [Chibi Interlude](../../skills/scene-expression-direction/references/chibi-interlude.md) | <img src="media/chibi-interlude.gif" width="245" alt="Chibi Interlude preview"> | A small SD performer, stepped smile and one supported hop respond to the refrain. |
+| [Cutout Performance](../../skills/scene-expression-direction/references/cutout-performance.md) | <img src="media/cutout-performance.gif" width="245" alt="Cutout Performance preview"> | A hinged envelope flap opens and the star drops behind the envelope face. Miku holds a complete drawing. |
+| [Chibi Interlude](../../skills/scene-expression-direction/references/chibi-interlude.md) | <img src="media/chibi-interlude.gif" width="245" alt="Chibi Interlude preview"> | Complete drawings share a floor anchor and show anticipation, a hop and a held landing. |
 | [Manga Panel Sequence](../../skills/scene-expression-direction/references/manga-panel-sequence.md) | <img src="media/manga-panel-sequence.gif" width="245" alt="Manga Panel Sequence preview"> | Read a character decision, then its object and consequence in three successive panels. |
 | [Kinetic Poster](../../skills/scene-expression-direction/references/kinetic-poster.md) | <img src="media/kinetic-poster.gif" width="245" alt="Kinetic Poster preview"> | Apricot and ink blocks, a large 星 and a cropped pose reorganize an act break. |
 | [Character Motion Graphics](../../skills/scene-expression-direction/references/character-motion-graphics.md) | <img src="media/character-motion-graphics.gif" width="245" alt="Character Motion Graphics preview"> | A star and line leave the character gesture on the same cue. |
@@ -65,4 +65,4 @@ Use `--movie-only`, `--studies-only` or `--shot manga-panel-sequence` to limit a
 
 ## Review
 
-The first layout's large manga panel cut Miku out of the frame. The revised crop restores her face, puts the balloon in adjacent open space, and keeps each reveal inside its own panel. The tabletop now uses a moving strip from the original painting and continues the painted edge over the cel. The release path clears the face and the headline sits above it. The ending uses a sunrise drawing with empty hands and keeps the closing line in the open part of the window. Review included full-size source frames, timed GIF samples and the cuts of the encoded MP4.
+The revised manga crop keeps Miku's face in view and the reveal inside its panel. The tabletop continues the painted edge over the cel, and the star release clears the face and text. The opening and closing illustrations each hold a fixed crop. The chibi chapter uses registered full drawings, with a grounded hold after the single hop. Review included full-size source frames, timed GIF samples and the cuts of the encoded MP4.

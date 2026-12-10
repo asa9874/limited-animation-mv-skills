@@ -5,7 +5,7 @@
 | [Character reference](../references/pose-transition-reference.png) and [five registered cels](../camera-direction/cels/) | Existing owner-supplied Google Imagen Miku reference and repository cels. The sample uses these cels at authored exposures and matches the new raster layers to the same identity. See the [Piapro character guidelines](https://piapro.net/intl/en_character.html). |
 | [Opening portrait](assets/hero.png) and [dawn portrait](assets/dawn.png) | Built-in ImageGen. First generated from the character reference. Closing portrait is an edit of the opening with a released star, changed gaze and sunrise palette. |
 | [Observatory interior](assets/post.png) and [coastal rooftop](assets/rooftop.png) | Built-in ImageGen clean scenic plates. The painterly desk strip is extracted at runtime from the interior. |
-| [Paper atlas](assets/paper-atlas.png) and [Miku parts](assets/miku-parts.png) | Built-in ImageGen transparent sources. Runtime crops isolate the props and mount body parts at measured pivots. |
+| [Paper atlas](assets/paper-atlas.png) | Built-in ImageGen transparent source. Runtime crops isolate the star, envelope flap and envelope face. The chibi and held character poses use the complete registered cels linked above. |
 | [Glint atlas](../animation-vfx-direction/studio/assets/drawn-fx-atlas.png) | Existing local generated VFX reference asset. |
 | [Score](score.py) | Original instrumental synthesized entirely from authored notes and deterministic code. |
 
@@ -22,7 +22,7 @@ The [repository code and documentation license](../../LICENSE) and the source ar
 
 ## Exact ImageGen prompts
 
-Built-in mode. The two atlases requested transparent backgrounds. The portraits and plates requested opaque artwork. Miku's design was used as reference only for the opening portrait and body part atlas. The dawn input was the generated opening portrait.
+Built-in mode. The paper atlas requested transparency. The portraits and plates requested opaque artwork. The opening portrait follows the Miku design reference, and the dawn portrait uses the generated opening image as input.
 
 ### hero
 
@@ -39,10 +39,6 @@ Built-in mode. The two atlases requested transparent backgrounds. The portraits 
 ### props
 
 > Use case: stylized-concept. Make a 1536-wide transparent RGBA illustration asset sheet, exactly four separate paper objects with enormous transparent gutters, no touch between items, no background or writing. Grid 2 columns x 2 rows on a landscape canvas. Top-left an unfolded warm cream square piece of washi with small angled corners, viewed nearly straight-on. Top-right a half-folded peach/salmon angular origami star, an intermediate deformation key with its center aligned and a visible crease. Bottom-left a clean energetic five-point warm apricot origami star, one point up, made from the same paper, bold central fold facets, same center in its tile. Bottom-right a cream airmail envelope partly open, dark violet liner, tiny apricot four-point seal, no lettering or stamps. Each isolated object fits middle 65% cell. Crisp expressive anime flat art for an illustrated Japanese Vocaloid music video, ink violet hand-drawn contours and delicately printed paper grain, high contrast edges for clean compositing. No extra objects, symbols, drop shadow outside, textures outside alpha, squares around cells or checkerboard.
-
-### rig
-
-> Use case: stylized-concept. Generate ONE genuinely transparent RGBA character parts illustration atlas in a very wide landscape ratio, format exact 4 columns x 2 equal rows, plenty of gutters, no grid lines or labels. These production sprite parts will later be arranged into a layered articulated original Hatsune Miku chibi character, based only on the identity of the attached artwork. All pieces face front in the same precise clean flat chibi anime line style with dark violet outlines, teal hair with darker flat teal shade, rose rectangular headset/pink two bangs clips, pale skin and grey-teal outfit. EACH of the following 8 pieces fully separated in the central 65% of its cell, never touching border or one another. Top row left-to-right: complete disproportionately large chibi smiling head with short bangs but no twin tails; separate joined pair of long teal twin-tail shapes formed like mirrored ribbons with open blank middle and their TOP hair roots far enough apart to fit either side of the head; single torso body only including collar grey top teal tie pleated skirt, no head no arms no legs; single detached arm in dark bell sleeve with teal edge and visible small open hand, extends vertically downward with shoulder at upper end. Bottom row left-to-right: single detached right leg with black stocking and teal boot extending vertically downward; closed smiling eyes and smile on matching complete chibi head of precisely same shapes as first cell, again no twin tails; small five-point apricot folded paper star; tiny irregular gold glint. All on true transparent background, no scene, no full characters, no texture or light bleed outside the parts. Rig asset sheet.
 
 ### dawn
 

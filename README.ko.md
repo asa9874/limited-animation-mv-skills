@@ -31,10 +31,10 @@
 
 | 표현 방식 | 예제의 사용 목적 | 개별 미리보기 |
 |---|---|---|
-| Single Hero Tableau | 일러스트 한 장과 여백. 짧은 푸시인으로 약속을 오래 보여줍니다. | [GIF](examples/scene-expression-direction/media/single-hero-tableau.gif) |
+| Single Hero Tableau | 일러스트 한 장을 고정 구도로 유지하고 여백에서 가사가 등장합니다. | [GIF](examples/scene-expression-direction/media/single-hero-tableau.gif) |
 | Layered Illustration Tableau | 미쿠·종이·책상을 분리하고 종이의 변화와 가림을 보여줍니다. | [GIF](examples/scene-expression-direction/media/layered-illustration-tableau.gif) |
-| Cutout Performance | 소매·다리·머리카락·머리를 분리해 팔 동작을 연출합니다. | [GIF](examples/scene-expression-direction/media/cutout-performance.gif) |
-| Chibi Interlude | 작은 SD 미쿠의 차분과 도약으로 후렴에 응답합니다. | [GIF](examples/scene-expression-direction/media/chibi-interlude.gif) |
+| Cutout Performance | 봉투 덮개가 열리고 종이별이 봉투 앞면 뒤로 들어갑니다. | [GIF](examples/scene-expression-direction/media/cutout-performance.gif) |
+| Chibi Interlude | 전신 작화를 바꿔 준비 동작과 도약, 착지를 보여줍니다. | [GIF](examples/scene-expression-direction/media/chibi-interlude.gif) |
 | Manga Panel Sequence | 미쿠의 결심, 종이별, 봉투를 서로 다른 컷에서 차례로 보여줍니다. | [GIF](examples/scene-expression-direction/media/manga-panel-sequence.gif) |
 | Kinetic Poster | 살구색·잉크색 면, 큰 星, 미쿠의 포즈가 포스터 구도를 바꿉니다. | [GIF](examples/scene-expression-direction/media/kinetic-poster.gif) |
 | Character Motion Graphics | 캐릭터 몸짓에서 별과 선이 이어져 동작의 방향을 보여줍니다. | [GIF](examples/scene-expression-direction/media/character-motion-graphics.gif) |

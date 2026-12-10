@@ -12,11 +12,11 @@
 
 | 구간 | 주된 표현 | 연출 의도 |
 |---|---|---|
-| 00–08초 | Single Hero Tableau | 첫 피아노와 벨 프레이즈의 여백을 살려 얼굴과 종이별을 보여줍니다. |
+| 00–08초 | Single Hero Tableau | 고정된 일러스트에서 얼굴과 종이별을 보여주고 여백에 가사를 띄웁니다. |
 | 08–16초 | Layered Illustration Tableau | 책상 앞뒤의 가림과 종이의 형태 변화로 접는 행동을 만듭니다. |
 | 16–22초 | Manga Panel Sequence | 미쿠의 결심, 종이별, 봉투를 컷의 읽기 순서에 맞춰 드러냅니다. |
 | 22–26초 | Collage Montage | 음악이 잦아들면 인화와 봉투를 바다 건너 이어지는 경로로 묶습니다. |
-| 26–34초 | Chibi Interlude | 리듬 파트가 열릴 때 작은 미쿠가 홉과 웃음으로 응답합니다. |
+| 26–34초 | Chibi Interlude | 작은 미쿠가 전신 포즈를 바꾸며 한 번 도약하고 착지 포즈를 유지합니다. |
 | 34–44초 | Multiplane World Scene | 난간·미쿠·바다가 다른 깊이에서 움직이며 별이 하늘로 떠납니다. |
 | 44–50초 | Single Hero Tableau | 같은 창문을 새벽에 다시 봅니다. 미쿠는 빈손으로 바깥을 바라봅니다. |
 
@@ -24,10 +24,10 @@
 
 | 표현 방식 | GIF | 장면에서 맡는 역할 |
 |---|---|---|
-| [Single Hero Tableau](../../skills/scene-expression-direction/references/single-hero-tableau.md) | <img src="media/single-hero-tableau.gif" width="245" alt="Single Hero Tableau 예제 GIF"> | 일러스트 한 장과 여백. 짧은 푸시인으로 약속을 오래 보여줍니다. |
+| [Single Hero Tableau](../../skills/scene-expression-direction/references/single-hero-tableau.md) | <img src="media/single-hero-tableau.gif" width="245" alt="Single Hero Tableau 예제 GIF"> | 일러스트의 구도와 크기를 고정하고 여백에서 가사가 등장합니다. |
 | [Layered Illustration Tableau](../../skills/scene-expression-direction/references/layered-illustration-tableau.md) | <img src="media/layered-illustration-tableau.gif" width="245" alt="Layered Illustration Tableau 예제 GIF"> | 미쿠·종이·책상을 분리하고 종이의 변화와 가림을 보여줍니다. |
-| [Cutout Performance](../../skills/scene-expression-direction/references/cutout-performance.md) | <img src="media/cutout-performance.gif" width="245" alt="Cutout Performance 예제 GIF"> | 소매·다리·머리카락·머리를 분리해 팔 동작을 연출합니다. |
-| [Chibi Interlude](../../skills/scene-expression-direction/references/chibi-interlude.md) | <img src="media/chibi-interlude.gif" width="245" alt="Chibi Interlude 예제 GIF"> | 작은 SD 미쿠의 차분과 도약으로 후렴에 응답합니다. |
+| [Cutout Performance](../../skills/scene-expression-direction/references/cutout-performance.md) | <img src="media/cutout-performance.gif" width="245" alt="Cutout Performance 예제 GIF"> | 미쿠의 전신 포즈를 유지한 채 봉투 덮개와 종이별이 움직입니다. |
+| [Chibi Interlude](../../skills/scene-expression-direction/references/chibi-interlude.md) | <img src="media/chibi-interlude.gif" width="245" alt="Chibi Interlude 예제 GIF"> | 전신 작화를 교체해 준비 동작, 도약, 착지를 표현합니다. |
 | [Manga Panel Sequence](../../skills/scene-expression-direction/references/manga-panel-sequence.md) | <img src="media/manga-panel-sequence.gif" width="245" alt="Manga Panel Sequence 예제 GIF"> | 미쿠의 결심, 종이별, 봉투를 서로 다른 컷에서 차례로 보여줍니다. |
 | [Kinetic Poster](../../skills/scene-expression-direction/references/kinetic-poster.md) | <img src="media/kinetic-poster.gif" width="245" alt="Kinetic Poster 예제 GIF"> | 살구색·잉크색 면, 큰 星, 미쿠의 포즈가 포스터 구도를 바꿉니다. |
 | [Character Motion Graphics](../../skills/scene-expression-direction/references/character-motion-graphics.md) | <img src="media/character-motion-graphics.gif" width="245" alt="Character Motion Graphics 예제 GIF"> | 캐릭터 몸짓에서 별과 선이 이어져 동작의 방향을 보여줍니다. |

@@ -6,12 +6,12 @@ A sustained verse, intimate pickup or lyric reveal benefits from a close encount
 
 ## Plan and prepare the art
 
-Request a wide master with roughly the actual delivery crop plus the planned move margin. Specify gaze, hand placement, screen side, background fill beyond the move and a clean area for the line. A front/side expression pair can drift in identity, so prefer small same-angle eye, mouth or highlight replacements registered to the original landmarks. Keep body and environment on the master if they will hold.
+Request a wide master composed for the final delivery crop. Specify gaze, hand placement, screen side and a clean area for the line. A same-angle expression change can use redrawn eyes or mouth registered to the original landmarks.
 
 ## Animate and implement
 
-Choose at most a few independent channels for the phrase, such as a modest push during the pickup and an eyelid or light change after its onset. Hold the decisive expression. Use one Pixi sprite or equivalent transform plus a local matte. GSAP can ease the camera. Route the readable lyric to typography direction.
+Lock the illustration's position and scale for the entire shot. Let the drawing hold while a new line of text enters or an authored expression changes. A fully static illustration is a valid choice for a sustained beat. Use a fixed sprite or image layer and a separate type pass. Use a new shot or a different scene expression when a change in viewpoint is the story event.
 
 ## Combine and review
 
-Carry the gaze, prop or edge into a lyric-led or layered cut. A constant zoom with no new read or a crop that hides the acting is a failure. Compare the widest and tightest frames, sample an expression swap, and verify camera overscan, face contrast and lyric coexistence at phone scale.
+Carry the gaze, prop or edge into a lyric-led or layered cut. Compare the first and last held frames to confirm the same framing. Check the face and the lyric at phone scale, and check landmarks around any expression change.

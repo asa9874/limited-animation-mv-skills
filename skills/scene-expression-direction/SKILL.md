@@ -19,10 +19,10 @@ Read only the references needed for the current scene. A mask, loop, silhouette 
 
 | Expression and primary read | Choose it when | Useful combination |
 |---|---|---|
-| [Single Hero Tableau](references/single-hero-tableau.md) | One illustration conveys the emotional turn | A held eye or object can hand off to lyric lettering |
+| [Single Hero Tableau](references/single-hero-tableau.md) | One illustration at a locked crop conveys the emotional turn | A held eye or object can hand off to lyric lettering |
 | [Layered Illustration Tableau](references/layered-illustration-tableau.md) | A familiar layout benefits from locally independent motion | Use a foreground occluder to reveal a cutout gesture |
-| [Cutout Performance](references/cutout-performance.md) | A gesture needs precise repeatable joints and attachments | Insert redrawn hands or contact cels where the silhouette changes |
-| [Chibi Interlude](references/chibi-interlude.md) | An expressive SD performance can punctuate or answer the refrain | Match an audio pickup, costume accent and prop from the main scene |
+| [Cutout Performance](references/cutout-performance.md) | A prop or purpose-built puppet needs precise hinges and attachments | Let a moving prop answer a held character cel |
+| [Chibi Interlude](references/chibi-interlude.md) | Whole SD pose drawings punctuate or answer the refrain | Match an audio pickup, costume accent and prop from the main scene |
 | [Manga Panel Sequence](references/manga-panel-sequence.md) | Ordered fragments reveal story information or reactions | Use Panel Relay for the handoff and a prop match cut out |
 | [Kinetic Poster](references/kinetic-poster.md) | A phrase or act break calls for changing graphic compositions | Reuse a headline color or centered object from the previous shot |
 | [Character Motion Graphics](references/character-motion-graphics.md) | Graphic feedback should amplify an acting cue | Bind one graphic path to a cutout or redrawn contact |

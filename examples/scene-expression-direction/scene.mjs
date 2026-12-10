@@ -121,36 +121,6 @@ function cel(parent, cels, n, x, y, width) {
   return art(parent,cels[n],x,y,width,270/544,520/544);
 }
 
-function rig(c, bits, x,y, magnification) {
-  const root=container(c);
-  root.position.set(x,y);
-  root.scale.set(magnification);
-  const leftTail=art(root,bits.leftTail,-53,-207,57,.63,.08);
-  const rightTail=art(root,bits.rightTail,53,-207,57,.36,.08);
-  const leftLeg=art(root,bits.leg,-23,-72,34,.50,.05);
-  const rightLeg=art(root,bits.leg,22,-72,34,.50,.05);
-  const sleeveB=art(root,bits.shortArm,37,-134,47,.36,.05);
-  sleeveB.scale.x *= -1;
-  art(root,bits.body,0,-141,115,.5,.09);
-  const sleeveA=art(root,bits.arm,-42,-141,48,.42,.08);
-  const head=art(root,bits.head,0,-143,165,.5,.88);
-  return {root,leftTail,rightTail,leftLeg,rightLeg,sleeveA,sleeveB,head};
-}
-
-function acting(parts,bits,t,chibi) {
-  const phase=t*tau/.96;
-  const q=Math.sin(phase);
-  const hit=lift((t+.02)%1.5,.12,.47);
-  parts.sleeveA.rotation=.37+.68*q+ (chibi?.40:.05)*hit;
-  parts.sleeveB.rotation=-.39-.53*q;
-  parts.head.rotation=.05*q-.043*hit;
-  parts.head.texture=(chibi && t%3.0>2.05 && t%3.0<2.68) ? bits.smile : bits.head;
-  parts.leftTail.rotation=.11*Math.sin(phase-.5)+.05;
-  parts.rightTail.rotation=.105*Math.sin(phase-.67)-.045;
-  parts.leftLeg.rotation=chibi ? -.17*Math.max(0,-q) : -.067*Math.max(0,-q);
-  parts.rightLeg.rotation=chibi ? .19*Math.max(0,q) : .073*Math.max(0,q);
-}
-
 function photograph(parent, tex, x,y,w,h, angle, tone=0xffffff) {
   const frame=container(parent);
   frame.position.set(x,y);
@@ -171,25 +141,19 @@ function ribbon(parent, tex, x,y,w, color) {
 }
 
 function cinematic(root, key, scene, a) {
-  const { hero,dawn,post,desk,rooftop,paper,fold,star,envelope,cels,bits,glintTexture }=a;
+  const { hero,dawn,post,desk,rooftop,paper,fold,star,envelope,flap,mailFace,cels,glintTexture }=a;
   if (key==='single-hero-tableau') {
     const end=scene==='epilogue';
-    const bg=plate(root,end?dawn:hero,993,'one hero drawing');
+    plate(root,end?dawn:hero,W,'locked hero illustration');
     const lx=end?109:119;
     const label=posterBar(root,end?'PAPER STAR':'A LETTER TO THE DAWN',end?87:91,end?328:185,end?NIGHT:PAPER);
     const main=lyric(root,end?'きみに、とどけ。':'紙の星を',lx,end?267:256,end?41:67,end?NIGHT:PAPER,{tracking:1.03});
     const second=end?null:lyric(root,'夜明けに',101,325,33,CORAL);
-    const gleam=ribbon(root,glintTexture,571,343,27,0xffedca);
     return (t,d) => {
-      const f=ease(t/d);
-      size(bg,993+(end?-20:55)*f);
-      bg.position.set(479+(end?9:-19)*f,270-9*f);
       const alpha=end ? 1-ease((t-(d-1.2))/1.2) : 1;
       label.alpha=alpha*ease((t-.4)/.72);
       main((t-(end?.42:.75))/.95,alpha);
       second?.((t-2.2)/.78,alpha);
-      gleam.alpha=end?0:.7*lift(t-3,.18,.64);
-      gleam.rotation=t*.11;
     };
   }
 
@@ -218,35 +182,52 @@ function cinematic(root, key, scene, a) {
     };
   }
 
-  if (key==='cutout-performance' || key==='chibi-interlude') {
-    const small=key==='chibi-interlude';
-    plate(root,small?rooftop:post,979);
-    if (!small) rect(root,0,0,W,H,NIGHT,.33);
+  if (key==='cutout-performance') {
+    plate(root,post,979);
+    rect(root,0,0,W,H,NIGHT,.18);
+    const x=357,y=353,width=276;
+    const crease=art(root,flap,x,y,width,.5,1);
+    const insert=art(root,star,x,y-79,109);
+    art(root,mailFace,x,y,width,.5,0);
+    const actor=cel(root,cels,1,703,479,291);
+    actor.tint=0xf3daea;
+    art(root,desk,480,453,979,.5,0);
+    const words=lyric(root,'星を、封筒へ',245,153,49,PAPER,{tracking:1.03});
+    const motion={open:.19,drop:0};
+    const envelopeAction=gsap.timeline({paused:true})
+      .to(motion,{open:1,duration:.42,ease:'sine.out'},.49)
+      .to(motion,{drop:1,duration:.65,ease:'sine.inOut'},1.49)
+      .to(motion,{open:.24,duration:.50,ease:'sine.inOut'},2.36);
+    return (t) => {
+      envelopeAction.seek(t);
+      crease.scale.y=crease.scale.x*motion.open;
+      insert.y=y-88+152*motion.drop;
+      insert.rotation=-.18+.18*motion.drop;
+      words((t-.25)/.80);
+    };
+  }
+
+  if (key==='chibi-interlude') {
+    plate(root,rooftop,979);
     const shadow=new Graphics();
     root.addChild(shadow);
-    const actor=rig(root,bits,small?584:556,small?483:497,small?.76:1.12);
-    const postmark=art(root,star,small?715:742,small?298:237,small?67:120);
-    const glint=ribbon(root,glintTexture,small?749:815,220,29,0xffebb1);
-    const words=lyric(root,small?'いっておいで':'てのひらから',114,small?241:302,small?56:48,
-      small?NIGHT:PAPER,{bold:small,tracking:1.03});
-    const move={x:small?558:550, y:0};
-    const sequence=gsap.timeline({paused:true})
-      .to(move,{x:small?616:552,duration:.67,ease:'sine.inOut'},.28)
-      .to(move,{y:small?18:0,duration:.25,ease:'power2.out'},1.42)
-      .to(move,{y:0,duration:.38,ease:'power2.in'},1.67)
-      .to(move,{x:small?590:555,duration:.8,ease:'sine.out'},2.25)
-      .to(move,{x:small?571:548,duration:.85,ease:'sine.inOut'},3.07);
+    const actor=cel(root,cels,2,570,483,220);
+    const postmark=art(root,star,724,310,72);
+    const glint=ribbon(root,glintTexture,752,253,26,0xffebb1);
+    const words=lyric(root,'いっておいで',114,231,56,NIGHT,{bold:true,tracking:1.03});
     return (t,d) => {
-      const q=d>5 ? (t*.76)%4 : t;
-      sequence.seek(q);
-      acting(actor,bits,q,small);
-      actor.root.position.set(move.x,(small?477:495)-move.y);
-      const hit=lift(q-2.06,.058,.28);
-      actor.root.scale.set((small?.76:1.08)*(1+hit*.05),(small?.76:1.08)*(1-hit*.09));
-      shadow.clear().ellipse(move.x,small?477:496,55-move.y*.45,9).fill({color:NIGHT,alpha:.27});
-      postmark.position.y=(small?300:267)-32*ease((t-.67)/d)+4.0*Math.sin(t*2.65);
-      postmark.rotation=-.14+.20*Math.sin(t*2.1);
-      glint.alpha=.67*lift((t+.1)%2.9,.16,.78);
+      // Shared sole registration for the full drawings; only the jump travels.
+      const airtime=clamp((t-1.5)/.50);
+      const height=4*airtime*(1-airtime)*33;
+      const groundX=570+36*airtime;
+      const pose=t<.50?2:t<1.50?1:t<2.00?3:t<3.00?4:t<4.50?0:t<6.00?1:4;
+      actor.texture=cels[pose];
+      actor.position.set(groundX,483-height);
+      shadow.clear().ellipse(groundX,483,44-height*.30,8)
+        .fill({color:NIGHT,alpha:.28-height*.003});
+      postmark.y=310-41*ease((t-.67)/(d*.69));
+      postmark.rotation=-.15+.34*ease((t-1.7)/(d*.46));
+      glint.alpha=.64*lift(t-2.1,.17,.60);
       words((t-.55)/.94);
     };
   }
@@ -526,21 +507,16 @@ export async function createProduction(width) {
     new FontFace('ChapterDela','url(/asset/dela.ttf)').load(),
   ]);
   for (const font of fonts) document.fonts.add(font);
-  const [hero,dawn,post,rooftop,papers,parts,fx,...cels]=await Promise.all(
-    ['hero.png','dawn.png','post.png','rooftop.png','paper-atlas.png','miku-parts.png','fx.png',
+  const [hero,dawn,post,rooftop,papers,fx,...cels]=await Promise.all(
+    ['hero.png','dawn.png','post.png','rooftop.png','paper-atlas.png','fx.png',
       'pose-01-wink.png','pose-02-heart.png','pose-03-cheek.png','pose-04-hop.png','pose-05-peace.png']
       .map(name=>Assets.load('/asset/'+name)));
   const assets={
     hero,dawn,post,desk:sub(post,0,796,1640,143),rooftop,cels,
     paper:sub(papers,190,46,418,417),fold:sub(papers,878,45,539,431),
     star:sub(papers,141,533,493,471),envelope:sub(papers,904,538,473,451),
+    flap:sub(papers,904,538,473,163),mailFace:sub(papers,904,701,473,288),
     glintTexture:sub(fx,962,872,279,278),grain:fineGrain(),
-    bits:{
-      head:sub(parts,53,28,389,391), smile:sub(parts,477,478,391,386),
-      leftTail:sub(parts,467,127,179,307),rightTail:sub(parts,730,126,168,310),
-      body:sub(parts,969,65,306,326),arm:sub(parts,1474,64,194,335),
-      shortArm:sub(parts,1485,149,181,245),leg:sub(parts,152,486,151,345),
-    },
   };
   const views=container(app.stage);
   const glints=upstreamGlint(app.stage);
@@ -562,7 +538,7 @@ export async function createProduction(width) {
     if(active)active.root.visible=false;
     active=current;active.root.visible=true;
     active.render(sec,duration);
-    glints(sec-(movie?duration*.70:2.10),['single-hero-tableau','chibi-interlude'].includes(cut[1]));
+    glints(sec-(movie?duration*.70:2.10),cut[1]==='chibi-interlude');
     fade.alpha=movie && index===0 ? 1-ease(sec/.55) :
       movie && index===MOVIE.length-1 ? ease((sec-duration+1.35)/1.35) : 0;
     app.render();

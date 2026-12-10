@@ -6,12 +6,12 @@ Use a short SD reaction, walk, hand wave or compact dance for a pickup, refrain 
 
 ## Plan and prepare the art
 
-Translate the primary character design into a compact proportion sheet. Retain distinctive bangs, hair hardware, costume colors and asymmetry. Ask for registered transparent keys or a hinged parts sheet, including a grounded pose, a small anticipation and a clear arrival. Include tiny props only if the audience will read them beside the face.
+Translate the primary design into compact proportions. Retain distinctive bangs, hair hardware, costume colors and asymmetry. Prepare each SD pose as a complete transparent drawing, with a readable grounded stance, an anticipation pose and a clear arrival. Keep the body, face and hair together on each cel. Register the drawings to a shared stance or floor contact. Prepare loose props as separate assets when they carry a cue.
 
 ## Animate and implement
 
-Stage a change of support before a jump or handoff. Animate a clear tilt, wave or landing and let hair react second. Mix drawing swaps with restrained GSAP spring or Pixi sprite moves. Preserve holds between bursts and vary spacing with the phrase.
+Stage the change of support with complete drawings. Change the cel on the cue, and move the whole cel on an arc for a jump if useful. Hold the landing to let the expression register. Author secondary hair shapes into the new drawings. Keep a planted drawing still on its support point.
 
 ## Combine and review
 
-Use a prop or color match to enter from a hero tableau and a movement direction to rejoin the next shot. Review small-size face and feet, the action's single read, and the moment held after contact. Continuous squash, equal bounces and jitter can erase the comic reaction.
+Use a prop or color match to enter from a hero tableau and a movement direction to rejoin the next shot. Review small-size face and feet, drawing-to-drawing silhouette, and the hold after contact. Check foot contact at each exposure boundary and watch the longest hold at playback speed.
