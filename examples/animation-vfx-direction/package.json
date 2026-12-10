@@ -1,0 +1,8 @@
+{
+  "name": "animation-vfx-studies",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "render": "node render.mjs" },
+  "dependencies": { "@napi-rs/canvas": "1.2.1" }
+}

@@ -33,6 +33,7 @@ Record only the controls the shot needs. A useful handoff names the shot's point
 | `pose-transition-direction` | Gesture anticipation, pose swap, contact and recoil, localized follow-through, and front-layer motifs or masks | Pose swap and impact frames, subject path, smear direction, and visibility needs |
 | `camera-direction` | Viewpoint, shot size, crop, lens and focus, camera projection, and edit continuity | Camera and focus curves, projected landmarks, and the planned cut |
 | `multiplane-animation` | Set depth, artwork and proxies in world space, occlusion, clean plates, and spatial light | World anchors, floor and shadow receivers, visible seams, and tested camera travel limits |
+| `animation-vfx-direction` | Effect shapes, compositing passes, and accents cued to the action or edit | Projected anchors, protected face and lyric regions, screen direction, and cut handles |
 
 Use one camera transform. For example, the pose editor defines the jump and its ground contact. The camera follows that path with its own timing, while cast shadows and layer motion share the projected scene. In a combined wipe or smear, designate which layer covers the swap and which movement supplies the visual direction.
 

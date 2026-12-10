@@ -63,6 +63,10 @@ The same five Miku cels are used in seven individual 16:9 camera studies and two
 
 The five Miku cels also appear in nine 16:9 spatial studies with new sets and props. The individual shots cover parallax, billboards and 3D cards, a fly-through, spatial type and particles, focus, a depth map, and a clean plate. Two shots combine spatial direction with Panel Relay and Lighting Cue. [Multiplane GIFs and reproduction commands](multiplane-animation/README.md)
 
+## Animation VFX studies
+
+Ten 16:9 shots reuse the Miku cels with original effect shapes and set designs. The individual studies range from drawn splash keys and manga lines to masked refraction and beat-phased graphics. The two combinations add ink accents to Soft Spring and a depth-split trail to a multiplane camera move. [VFX GIFs, dependencies, and reproduction commands](animation-vfx-direction/README.md)
+
 ## 한국어 안내
 
 춤 예제에는 **즌다몬**, MV 전환 예제에는 **하츠네 미쿠** 이미지를 사용했습니다. 두 레퍼런스는 저장소 운영자가 Google Imagen으로 생성했습니다. 펠트 나방은 텍스트 설명으로 생성했습니다. MIT 라이선스는 자체 코드와 스킬 문서에 적용하며, 레퍼런스·예제 작화·완성 미디어는 적용 범위에서 제외합니다.
@@ -72,3 +76,5 @@ The five Miku cels also appear in nine 16:9 spatial studies with new sets and pr
 같은 미쿠 작화를 활용한 카메라 연출은 [16:9 카메라 예제](camera-direction/README.md)에서 개별·조합 GIF와 MP4, 재현 방법을 확인할 수 있습니다.
 
 같은 작화에 새 배경과 소품을 합성한 16:9 공간 연출은 개별 7편과 조합 2편으로 구성됩니다. [멀티플레인 GIF와 재현 방법](multiplane-animation/README.md)
+
+미쿠 작화에 새 이펙트를 더한 16:9 VFX 연출은 개별 8편과 조합 2편입니다. [VFX GIF와 재현 방법](animation-vfx-direction/README.md)

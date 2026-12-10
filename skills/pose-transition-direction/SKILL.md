@@ -55,3 +55,5 @@ Read [research and evaluation](references/research.md) for sources and their app
 When working with `camera-direction`, hand over the pose-swap frames, subject path, contact timing, and any wipe or smear direction. Check those effects against the projected motion and framing from the shared camera.
 
 When working with `multiplane-animation`, keep pose swaps, the lead accent, and the graphic handoff on the transition timeline. Hand off the subject path, contact events, and coverage windows for stage placement, depth-sorted cards, foreground occlusion, and lighting on set surfaces.
+
+When working with `animation-vfx-direction`, keep contact, pose swaps and read windows on the transition timeline. Hand off those events and coverage bounds so the visual effects pass can shape ink, impact, light or an optical accent around them.

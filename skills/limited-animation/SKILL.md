@@ -30,3 +30,5 @@ Consult [research notes](references/research.md) when matching a production appr
 When working with `camera-direction`, hand over cel IDs, exposure timings, source-space landmarks, and safe art margins. Use a shared timeline so the camera can frame the action while preserving the chosen exposure.
 
 When working with `multiplane-animation`, deliver registered RGBA cels, separated moving parts where needed, and the support point or authored lift for each drawing. The spatial pass places those assets on the set and resolves occlusion and contact shadows.
+
+When working with `animation-vfx-direction`, share replacement smear cels, silhouette and pivot guides, and the frames of contact or release. Keep overlay ink, trails, or composited lighting on separately controlled effects passes.

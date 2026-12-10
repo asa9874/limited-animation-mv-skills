@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-적은 수의 작화로 표현력 있는 캐릭터 애니메이션을 만드는 네 가지 Agent Skill입니다. 캐릭터 루프와 일본 애니메이션·보컬로이드 MV에 필요한 작화, 포즈 전환, 카메라, 2.5D 공간을 설계합니다.
+적은 수의 작화로 표현력 있는 캐릭터 애니메이션을 만드는 다섯 가지 Agent Skill입니다. 캐릭터 루프와 일본 애니메이션·보컬로이드 MV에 필요한 작화, 포즈 전환, 카메라, 2.5D 공간, 시각 효과를 설계합니다.
 
 | 스킬 | 쓰는 상황 | 결과물 |
 |---|---|---|
@@ -10,6 +10,7 @@
 | [`pose-transition-direction`](skills/pose-transition-direction/SKILL.md) | MV 포즈 전환, 접지와 바운스, 예비 동작과 후속 움직임, 그래픽·효과음 타이밍 | 컷별 연출안과 프레임 단위 스프링 곡선 계산 도구 |
 | [`camera-direction`](skills/camera-direction/SKILL.md) | 숏 크기·앵글, 구도, 동적 카메라, 패럴랙스, 렌즈·초점, 타이밍과 숏 연속성 | 카메라 연출안과 별도로 재현 가능한 16:9 시연 |
 | [`multiplane-animation`](skills/multiplane-animation/SKILL.md) | 2.5D 세트 구축, 일러스트 투영, 3D 카드, 가림, 공간 타이포, 깊이맵과 조명 | 공간과 레이어 설계, 재현 가능한 16:9 시연 |
+| [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | 임팩트 프레임, 손그림·만화 이펙트, 잔상과 궤적, 그래픽, 조명, 왜곡과 리듬 합성 | 이펙트 큐와 레이어 설계, 재현 가능한 16:9 시연 |
 
 ## 제작 예제
 
@@ -57,6 +58,14 @@ GIF는 무음 미리보기입니다. 연결된 MP4에는 스테레오 효과음�
 
 [개별 GIF 7개, 조합 GIF 2개, 렌더링 재현 방법](examples/multiplane-animation/README.md)
 
+### 16:9 애니메이션 VFX 예제
+
+| 손그림 물보라 | 리듬 그래픽 | 멀티플레인 카메라 + 궤적 |
+|---|---|---|
+| <img src="examples/animation-vfx-direction/drawn-splash.gif" width="220" alt="착지할 때 펼쳐지는 손그림 물보라와 물방울"> | <img src="examples/animation-vfx-direction/graphic-rhythm.gif" width="220" alt="JIZURA의 삼각형과 원형 마스크로 전환되는 포즈"> | <img src="examples/animation-vfx-direction/combinations/parallax-trail.gif" width="220" alt="멀티플레인 무대가 움직이면서 미쿠 앞뒤를 지나는 빛의 궤적"> |
+
+[개별 GIF 8개, 조합 GIF 2개, 소스 코드와 렌더링 재현 방법](examples/animation-vfx-direction/README.md)
+
 ### 리미티드 애니메이션 루프
 
 | 캐릭터 춤 | 펠트 나방 날갯짓 |
@@ -75,7 +84,7 @@ GIF는 무음 미리보기입니다. 연결된 MP4에는 스테레오 효과음�
 
 ## Codex 설치와 호출
 
-`skills/`에서 필요한 스킬 폴더를 작업 프로젝트의 `.agents/skills/`에 복사합니다. 작화·포즈 전환·카메라·공간 연출을 한 흐름에서 쓰려면 네 폴더를 모두 복사합니다. 해당 프로젝트의 Codex 채팅에서 스킬 이름을 멘션합니다. [Codex 스킬 탐색 위치](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+`skills/`에서 필요한 스킬 폴더를 작업 프로젝트의 `.agents/skills/`에 복사합니다. 작화·포즈 전환·카메라·공간·시각 효과를 한 흐름에서 쓰려면 다섯 폴더를 모두 복사합니다. 해당 프로젝트의 Codex 채팅에서 스킬 이름을 멘션합니다. [Codex 스킬 탐색 위치](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
 > $limited-animation으로 이 캐릭터가 손을 흔드는 투명 애니메이션을 만들어줘. 눈을 깜빡일 때 몸은 유지하고, 손짓의 강세가 읽히게 해줘. RGBA PNG와 APNG로 내보내줘.
 
@@ -86,6 +95,8 @@ GIF는 무음 미리보기입니다. 연결된 MP4에는 스테레오 효과음�
 > $camera-direction으로 후렴의 16:9 카메라를 설계해줘. 정면 작화를 유지하고, 점프에서 카메라를 뒤로 빼며 무대를 보여줘. 동작 중 컷을 바꿀 때 진행 방향을 이어줘.
 
 > $multiplane-animation으로 이 작화에 맞는 16:9 무대를 구성해줘. 아치가 캐릭터 주변을 스쳐 지나가게 하고 가사는 무대 안 캐릭터 뒤에 배치해줘. 마지막 포즈에 맞춰 바닥 조명을 밝혀줘.
+
+> $animation-vfx-direction으로 후렴의 착지에 작은 손그림 물보라를 넣어줘. 얼굴과 가사는 잘 읽히게 두고, 물방울과 바닥 물결은 서로 다른 타이밍으로 정리해줘.
 
 ## 로컬 도구 실행
 
@@ -116,7 +127,8 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | 노출 타이밍, 변형, 스프링 곡선 | [모션 제작 가이드](skills/pose-transition-direction/references/motion-playbook.md) |
 | 프레이밍, 카메라 움직임, 렌즈·초점, 숏 연속성 | [카메라 연출 스킬과 가이드](skills/camera-direction/SKILL.md) |
 | 공간 구성, 깊이와 가림, 2.5D 효과 | [멀티플레인 애니메이션 스킬과 가이드](skills/multiplane-animation/SKILL.md) |
-| 조사와 출처 | [리미티드 애니메이션](skills/limited-animation/references/research.md) · [포즈 전환](skills/pose-transition-direction/references/research.md) · [카메라 연출](skills/camera-direction/references/research.md) · [멀티플레인 애니메이션](skills/multiplane-animation/references/research.md) |
+| 손그림 FX, 리듬, 합성, 구현 도구 선택 | [애니메이션 VFX 연출 스킬과 가이드](skills/animation-vfx-direction/SKILL.md) |
+| 조사와 출처 | [리미티드 애니메이션](skills/limited-animation/references/research.md) · [포즈 전환](skills/pose-transition-direction/references/research.md) · [카메라 연출](skills/camera-direction/references/research.md) · [멀티플레인 애니메이션](skills/multiplane-animation/references/research.md) · [애니메이션 VFX](skills/animation-vfx-direction/references/research.md) |
 
 ## 라이선스
 

@@ -2,7 +2,7 @@
 
 [한국어](README.ko.md)
 
-Four Agent Skills for making expressive character animation from a small set of drawings. Direct the poses, time the transitions, plan the camera, and build 2.5D sets for character loops and anime or Vocaloid music videos.
+Five Agent Skills for making expressive character animation from a small set of drawings. Direct poses, transitions, camera, 2.5D sets, and visual effects for character loops and anime or Vocaloid music videos.
 
 | Skill | Use it for | Output |
 |---|---|---|
@@ -10,6 +10,7 @@ Four Agent Skills for making expressive character animation from a small set of 
 | [`pose-transition-direction`](skills/pose-transition-direction/SKILL.md) | MV pose transitions, grounded bounce, anticipation, follow-through, graphics, and sound cues | A shot-by-shot transition plan and a local spring-curve sampler |
 | [`camera-direction`](skills/camera-direction/SKILL.md) | Shot size, staging, dynamic camera, parallax, lens and focus, camera timing, and shot continuity | A framing and camera plan, with separate reproducible 16:9 studies |
 | [`multiplane-animation`](skills/multiplane-animation/SKILL.md) | 2.5D set construction, projected art, 3D cards, occlusion, spatial type, depth maps, and lighting | A spatial layout and layer plan, with reproducible 16:9 studies |
+| [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | Animated impact frames, hand-drawn and manga effects, motion trails, graphics, light, distortion, and rhythmic compositing | A cue and effects-pass plan, with reproducible 16:9 studies |
 
 ## Examples
 
@@ -57,6 +58,14 @@ The GIFs are silent previews. The linked MP4s include stereo effects. [Technique
 
 [Seven individual GIFs, two combination GIFs, and render instructions](examples/multiplane-animation/README.md)
 
+### 16:9 animation VFX studies
+
+| Drawn Splash | Graphic Rhythm | Multiplane Camera + Orbital Trail |
+|---|---|---|
+| <img src="examples/animation-vfx-direction/drawn-splash.gif" width="220" alt="Miku lands into drawn splash shapes and droplets"> | <img src="examples/animation-vfx-direction/graphic-rhythm.gif" width="220" alt="JIZURA triangles and circular reveals mark the pose changes"> | <img src="examples/animation-vfx-direction/combinations/parallax-trail.gif" width="220" alt="A trail passes both behind and in front of Miku on a sliding multiplane stage"> |
+
+[Eight individual GIFs, two combination GIFs, source code, and render instructions](examples/animation-vfx-direction/README.md)
+
 ### Limited animation loops
 
 | Dance loop | Felt moth wingbeat |
@@ -75,7 +84,7 @@ The repository owner generated both reference images with Google Imagen. The fel
 
 ## Install in Codex
 
-Copy the skill folders you need from `skills/` into the target project's `.agents/skills/` directory. Install all four to combine drawing, pose transitions, camera direction, and spatial staging. Invoke a skill by name in a Codex chat opened from that project. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+Copy the skill folders you need from `skills/` into the target project's `.agents/skills/` directory. Install all five to combine drawing, pose transitions, camera direction, spatial staging, and visual effects. Invoke a skill by name in a Codex chat opened from that project. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
 > Use $limited-animation to make a transparent character greeting from my reference. Hold the body during the blink and give the wave a clear accent. Deliver RGBA PNGs and an APNG.
 
@@ -86,6 +95,8 @@ Copy the skill folders you need from `skills/` into the target project's `.agent
 > Use $camera-direction to plan a 16:9 chorus reveal. Keep these cels front-facing, bring the camera back as the performer jumps, and preserve screen direction when cutting during the action.
 
 > Use $multiplane-animation to build a 16:9 stage from these cels. Make the foreground arch pass around the performer, place the words behind her in the set, and time the floor light to the final pose.
+
+> Use $animation-vfx-direction to draw a small splash on the chorus landing. Keep the face and lyric clear, then let droplets and the floor ripple settle on separate timing.
 
 ## Run the local tools
 
@@ -116,7 +127,8 @@ The packaged skills and scripts require no separate paid API, API key, or extern
 | Timing, deformation, and spring curves | [Motion playbook](skills/pose-transition-direction/references/motion-playbook.md) |
 | Framing, camera movement, optics, and continuity | [Camera Direction skill and guides](skills/camera-direction/SKILL.md) |
 | Spatial construction, depth and occlusion, and 2.5D effects | [Multiplane Animation skill and guides](skills/multiplane-animation/SKILL.md) |
-| Production research and sources | [Limited animation](skills/limited-animation/references/research.md) · [Pose transitions](skills/pose-transition-direction/references/research.md) · [Camera direction](skills/camera-direction/references/research.md) · [Multiplane animation](skills/multiplane-animation/references/research.md) |
+| Drawn VFX, rhythm, alpha composites, and tool choice | [Animation VFX Direction skill and guides](skills/animation-vfx-direction/SKILL.md) |
+| Production research and sources | [Limited animation](skills/limited-animation/references/research.md) · [Pose transitions](skills/pose-transition-direction/references/research.md) · [Camera direction](skills/camera-direction/references/research.md) · [Multiplane animation](skills/multiplane-animation/references/research.md) · [Animation VFX](skills/animation-vfx-direction/references/research.md) |
 
 ## License
 
