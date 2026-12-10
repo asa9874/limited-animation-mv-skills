@@ -35,7 +35,6 @@ Record only the controls the shot needs. A useful handoff names the shot's point
 | `multiplane-animation` | Set depth, artwork and proxies in world space, occlusion, clean plates, and spatial light | World anchors, floor and shadow receivers, visible seams, and tested camera travel limits |
 | `animation-vfx-direction` | Effect shapes, compositing passes, and accents cued to the action or edit | Projected anchors, protected face and lyric regions, screen direction, and cut handles |
 | `typography-direction` | Reading and lyric timing, type placement and motion, and stable caption tracks | Safe crop, focus and readability limits, projected anchors for spatial lettering |
-| `cinematic-compositing` | Lighting integration, exposure and color, optical response, and final image assembly | Lens and focus intent, camera range, and consistent exposure across cuts |
 
 Use one camera transform. For example, the pose editor defines the jump and its ground contact. The camera follows that path with its own timing, while cast shadows and layer motion share the projected scene. In a combined wipe or smear, designate which layer covers the swap and which movement supplies the visual direction.
 

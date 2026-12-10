@@ -33,7 +33,6 @@ Decide what the audience should read, at which moment, and how the letters parti
 | `camera-direction` | View, lens, framing and continuity | Per-frame projection, screen direction and safe crop |
 | `multiplane-animation` | World cards, depth, surfaces and inter-layer visibility | Plane pose, shared camera, depth order and occlusion mattes |
 | `animation-vfx-direction` | Effect look, masked light, trajectories and post passes | Blend/matte order, blur spread, effect envelope and readable areas |
-| `cinematic-compositing` | Final scene light, color, focus and optical pass placement | Clean text alpha, approved display-white target, and separate caption ordering |
 | `typography-direction` | Text accuracy, shape, layout, lyric and reading cues, type-related motion, clean type and caption tracks | Verified copy, bounds, anchor, dwell and alpha outputs |
 
 When an effect wraps type, share its matte and preserve a clean reading pass. When a transition uses a word as a wipe, confirm the cover window on both pose extremes. When an in-world word is intentionally hidden, preserve a separate reading path if the words carry required information.

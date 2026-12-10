@@ -71,10 +71,6 @@ Ten 16:9 shots reuse the Miku cels with original effect shapes and set designs. 
 
 Ten 16:9 studies use the shared cels and JIZURA v0.14.0. They include vertical Japanese type, Korean karaoke, English beat typography, glyph effects, occlusion, and combinations with Soft Spring and multiplane camera movement. [Typography GIFs, source code, and reproduction commands](typography-direction/README.md)
 
-## Cinematic compositing studies
-
-Six 16:9 Blender studies use the shared cels, original sets and light, and matched PNG comparisons. Four individual studies show window shafts, foliage shadows, backlight, and shallow focus. Two combine a multiplane camera with mist or a landing with a light cue. [Finished GIFs, before/after PNGs, and render instructions](cinematic-compositing/README.md)
-
 ## 한국어 안내
 
 춤 예제에는 **즌다몬**, MV 전환 예제에는 **하츠네 미쿠** 이미지를 사용했습니다. 두 레퍼런스는 저장소 운영자가 Google Imagen으로 생성했습니다. 펠트 나방은 텍스트 설명으로 생성했습니다. MIT 라이선스는 자체 코드와 스킬 문서에 적용하며, 레퍼런스·예제 작화·완성 미디어는 적용 범위에서 제외합니다.
@@ -88,5 +84,3 @@ Six 16:9 Blender studies use the shared cels, original sets and light, and match
 미쿠 작화에 새 이펙트를 더한 16:9 VFX 연출은 개별 8편과 조합 2편입니다. [VFX GIF와 재현 방법](animation-vfx-direction/README.md)
 
 JIZURA로 제작한 16:9 타이포그래피 연출은 개별 8편과 조합 2편입니다. [타이포그래피 GIF와 재현 방법](typography-direction/README.md)
-
-Blender로 제작한 16:9 촬영 합성 개별 4편과 조합 2편입니다. [완성 GIF·전후 PNG·재현 방법](cinematic-compositing/README.md)

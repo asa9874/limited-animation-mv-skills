@@ -2,7 +2,7 @@
 
 [한국어](README.ko.md)
 
-Seven Agent Skills for making expressive character animation from a small set of drawings. Direct poses, transitions, camera, 2.5D sets, visual effects, typography, and cinematic compositing for character loops and anime or Vocaloid music videos.
+Six Agent Skills for making expressive character animation from a small set of drawings. Direct poses, transitions, camera, 2.5D sets, visual effects, and typography for character loops and anime or Vocaloid music videos.
 
 | Skill | Use it for | Output |
 |---|---|---|
@@ -12,7 +12,6 @@ Seven Agent Skills for making expressive character animation from a small set of
 | [`multiplane-animation`](skills/multiplane-animation/SKILL.md) | 2.5D set construction, projected art, 3D cards, occlusion, spatial type, depth maps, and lighting | A spatial layout and layer plan, with reproducible 16:9 studies |
 | [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | Animated impact frames, hand-drawn and manga effects, motion trails, graphics, light, distortion, and rhythmic compositing | A cue and effects-pass plan, with reproducible 16:9 studies |
 | [`typography-direction`](skills/typography-direction/SKILL.md) | Japanese, Korean and English lettering, lyric motion, subtitles, karaoke, and spatial type with JIZURA | A typography and cue plan, with reproducible 16:9 studies |
-| [`cinematic-compositing`](skills/cinematic-compositing/SKILL.md) | Anime photography, cel-preserving relighting, atmosphere, lens effects, color and final shot compositing | A pass and lighting plan, with reproducible 16:9 GIFs and matched PNG comparisons |
 
 ## Examples
 
@@ -76,14 +75,6 @@ The GIFs are silent previews. The linked MP4s include stereo effects. [Technique
 
 [Eight individual GIFs, two combination GIFs, source code, and render instructions](examples/typography-direction/README.md)
 
-### 16:9 cinematic compositing studies
-
-| Window Shafts | Dappled Courtyard | Multiplane Camera + Marine Mist |
-|---|---|---|
-| <img src="examples/cinematic-compositing/window-shafts/animation.gif" width="220" alt="Window shafts draw a warm pattern on the floor beside Miku"> | <img src="examples/cinematic-compositing/dappled-courtyard/animation.gif" width="220" alt="Canopy shadows move across a courtyard"> | <img src="examples/cinematic-compositing/mist-parallax/animation.gif" width="220" alt="A moving camera separates near reeds and misty ridges"> |
-
-[Four individual studies, two combinations, before/after PNGs, and render instructions](examples/cinematic-compositing/README.md)
-
 ### Limited animation loops
 
 | Dance loop | Felt moth wingbeat |
@@ -102,7 +93,7 @@ The repository owner generated both reference images with Google Imagen. The fel
 
 ## Install in Codex
 
-Copy the skill folders you need from `skills/` into the target project's `.agents/skills/` directory. Install all seven to combine drawing, pose transitions, camera direction, spatial staging, visual effects, typography, and shot compositing. Invoke a skill by name in a Codex chat opened from that project. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+Copy the skill folders you need from `skills/` into the target project's `.agents/skills/` directory. Install all six to combine drawing, pose transitions, camera direction, spatial staging, visual effects, and typography. Invoke a skill by name in a Codex chat opened from that project. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
 > Use $limited-animation to make a transparent character greeting from my reference. Hold the body during the blink and give the wave a clear accent. Deliver RGBA PNGs and an APNG.
 
@@ -117,8 +108,6 @@ Copy the skill folders you need from `skills/` into the target project's `.agent
 > Use $animation-vfx-direction to draw a small splash on the chorus landing. Keep the face and lyric clear, then let droplets and the floor ripple settle on separate timing.
 
 > Use $typography-direction to set the Japanese lyric vertically on the window behind the performer. Let the camera slide reveal it and keep the Korean translation steady at the bottom.
-
-> Use $cinematic-compositing to light this cel in a late-afternoon room. Let the window cast warm shafts and shadows on the floor, and keep the face and original linework readable. Render a matched before and after.
 
 ## Run the local tools
 
@@ -139,7 +128,6 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | Render the multiplane studies | Python 3.10+, Pillow, NumPy, and FFmpeg. [Reproduction steps](examples/multiplane-animation/README.md) |
 | Render the VFX studies | Node.js 22+, `@napi-rs/canvas` 1.2.1, and FFmpeg. Manga Focus and Graphic Rhythm also use a pinned JIZURA checkout (MIT). [Reproduction steps](examples/animation-vfx-direction/README.md#reproduce-the-gifs) · [Dependency licenses](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
 | Render the typography studies | JIZURA v0.14.0 (MIT), Node.js 22+, `@napi-rs/canvas` 1.2.1, FFmpeg, and four pinned OFL fonts. [Reproduction steps](examples/typography-direction/README.md#reproduce-the-gifs) · [Dependencies and licenses](skills/typography-direction/references/jizura.md#what-the-local-experiments-validate) |
-| Render the cinematic compositing studies | Blender 4.5.10 LTS with bundled bpy and OpenColorIO, EEVEE or Cycles CPU, and FFmpeg for GIFs. [Reproduction steps](examples/cinematic-compositing/README.md#reproduce-the-renders) · [Dependencies and licenses](skills/cinematic-compositing/references/blender.md#dependencies-and-licenses) |
 
 The packaged skills and scripts require no separate paid API, API key, or external MCP connection.
 
@@ -156,8 +144,7 @@ The packaged skills and scripts require no separate paid API, API key, or extern
 | Spatial construction, depth and occlusion, and 2.5D effects | [Multiplane Animation skill and guides](skills/multiplane-animation/SKILL.md) |
 | Drawn VFX, rhythm, alpha composites, and tool choice | [Animation VFX Direction skill and guides](skills/animation-vfx-direction/SKILL.md) |
 | Lyric motion, subtitles, multilingual typesetting, and JIZURA | [Typography Direction skill and guides](skills/typography-direction/SKILL.md) |
-| Anime photography, light, optics, grading, and Blender | [Cinematic Compositing skill and guides](skills/cinematic-compositing/SKILL.md) |
-| Production research and sources | [Limited animation](skills/limited-animation/references/research.md) · [Pose transitions](skills/pose-transition-direction/references/research.md) · [Camera direction](skills/camera-direction/references/research.md) · [Multiplane animation](skills/multiplane-animation/references/research.md) · [Animation VFX](skills/animation-vfx-direction/references/research.md) · [Typography](skills/typography-direction/references/research.md) · [Cinematic compositing](skills/cinematic-compositing/references/research.md) |
+| Production research and sources | [Limited animation](skills/limited-animation/references/research.md) · [Pose transitions](skills/pose-transition-direction/references/research.md) · [Camera direction](skills/camera-direction/references/research.md) · [Multiplane animation](skills/multiplane-animation/references/research.md) · [Animation VFX](skills/animation-vfx-direction/references/research.md) · [Typography](skills/typography-direction/references/research.md) |
 
 ## License
 
