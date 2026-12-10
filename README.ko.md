@@ -1,102 +1,37 @@
-# 리미티드 애니메이션 스킬
+# 리미티드 애니메이션 MV 제작 스킬
 
 [English](README.md)
 
-적은 수의 작화로 표현력 있는 캐릭터 애니메이션을 만드는 여섯 가지 Agent Skill입니다. 캐릭터 루프와 일본 애니메이션·보컬로이드 MV에 필요한 작화, 포즈 전환, 카메라, 2.5D 공간, 시각 효과, 타이포그래피를 설계합니다.
+소수의 작화로 일본 애니메이션풍·보컬로이드 MV를 만드는 Agent Skill 여섯 가지입니다. 캐릭터 연기, 포즈 전환, 카메라, 공간 레이어, 시각 효과, 가사 연출을 조합할 수 있습니다.
 
-| 스킬 | 쓰는 상황 | 결과물 |
+## 대표 MV
+
+### 창문에 걸린 봄노래
+
+카메라가 오른쪽으로 이동하면서 창문 너머로 걷는 하츠네 미쿠를 따라갑니다. 창틀·캐릭터·일본어 가사가 서로 다른 레이어에서 움직입니다. 분홍 잎을 따라 나뭇가지 위 고양이로 넘어가고, 마지막에 두 캐릭터의 시선이 만납니다.
+
+[<img src="examples/music-videos/spring-through-the-window/poster.jpg" alt="창문에 걸린 봄노래 MP4 재생, 분홍 잎 사이로 시선을 교환하는 미쿠와 고양이" width="800">](examples/music-videos/spring-through-the-window/spring-through-the-window.mp4)
+
+[완성 MP4 보기](examples/music-videos/spring-through-the-window/spring-through-the-window.mp4) · [장면별 제작 노트와 재현 방법](examples/music-videos/spring-through-the-window/README.ko.md)
+
+1920 × 1080 · 30fps · 30초 · 무음
+
+| 입력 1 · 창문 너머 미쿠 | 입력 2 · 나뭇가지 위 고양이 | 입력 3 · 두 캐릭터의 시선 |
 |---|---|---|
-| [`limited-animation`](skills/limited-animation/SKILL.md) | 레퍼런스에 맞춘 캐릭터 작화, 포즈 설계, 기준점 정렬, 노출 시간 결정 | 투명 PNG 작화, GIF·APNG 미리보기, 출력 검증 기록 |
-| [`pose-transition-direction`](skills/pose-transition-direction/SKILL.md) | MV 포즈 전환, 접지와 바운스, 예비 동작과 후속 움직임, 그래픽·효과음 타이밍 | 컷별 연출안과 프레임 단위 스프링 곡선 계산 도구 |
-| [`camera-direction`](skills/camera-direction/SKILL.md) | 숏 크기·앵글, 구도, 동적 카메라, 패럴랙스, 렌즈·초점, 타이밍과 숏 연속성 | 카메라 연출안과 별도로 재현 가능한 16:9 시연 |
-| [`multiplane-animation`](skills/multiplane-animation/SKILL.md) | 2.5D 세트 구축, 일러스트 투영, 3D 카드, 가림, 공간 타이포, 깊이맵과 조명 | 공간과 레이어 설계, 재현 가능한 16:9 시연 |
-| [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | 2D 애니메이션 VFX 미술 연출, 손그림·생성 스프라이트, 만화 효과, 리본, 글린트, 조명과 셰이더 | 이펙트 큐와 레이어 설계, 알파 에셋 제작, 16:9 재현 예제 |
-| [`typography-direction`](skills/typography-direction/SKILL.md) | JIZURA 기반 일본어·한국어·영어 레터링, 가사 모션, 자막, 가라오케, 공간 타이포 | 문자 배치와 큐 설계, 재현 가능한 16:9 시연 |
+| [<img src="examples/music-videos/spring-through-the-window/assets/16623.png" width="250" alt="학교 복도 창문 너머로 보이는 하츠네 미쿠">](examples/music-videos/spring-through-the-window/assets/16623.png) | [<img src="examples/music-videos/spring-through-the-window/assets/16624.png" width="250" alt="분홍 잎이 펼쳐진 나뭇가지 위 고양이">](examples/music-videos/spring-through-the-window/assets/16624.png) | [<img src="examples/music-videos/spring-through-the-window/assets/16625.png" width="250" alt="위에서 내려다본 미쿠와 고양이의 시선 교환">](examples/music-videos/spring-through-the-window/assets/16625.png) |
 
-## 제작 예제
+## 스킬별 예제 모음
 
-### 같은 다섯 작화로 만든 아홉 가지 MV 전환
-
-| Soft Spring | Ribbon Reveal | Beat Pop |
+| Agent Skill | 사용 분야 | GIF 예제 |
 |---|---|---|
-| <img src="examples/pose-transitions/soft-spring.gif" width="210" alt="접지감 있는 바운스와 머리카락의 후속 움직임을 보여주는 Soft Spring"> | <img src="examples/pose-transitions/ribbon-reveal.gif" width="210" alt="리본으로 포즈 교체를 가리는 Ribbon Reveal"> | <img src="examples/pose-transitions/beat-pop.gif" width="210" alt="박자에 맞춘 컷과 마지막 포즈의 강세를 보여주는 Beat Pop"> |
-| 발을 기준으로 몸이 눌렸다 복귀하고 머리끝이 늦게 반응합니다. | 두 번의 포즈 교체는 리본으로 가리고 점프와 착지는 보여줍니다. | 박에 맞춰 포즈를 교체하고 마지막 양손 브이에 가장 큰 강세를 줍니다. |
-| [효과음 포함 60fps MP4](examples/pose-transitions/soft-spring-60fps.mp4) | [효과음 포함 60fps MP4](examples/pose-transitions/ribbon-reveal-60fps.mp4) | [효과음 포함 60fps MP4](examples/pose-transitions/beat-pop-60fps.mp4) |
+| [`limited-animation`](skills/limited-animation/SKILL.md) | 캐릭터 연기, 포즈와 작화, 위치 등록, 노출 타이밍 | [춤·펠트 나방 루프](examples/limited-animation/README.md) |
+| [`pose-transition-direction`](skills/pose-transition-direction/SKILL.md) | Soft Spring, Ribbon Reveal, Beat Pop 등 포즈 전환 | [개별 기법 9종](examples/pose-transitions/README.md#individual-examples) · [조합](examples/pose-transitions/README.md#combination-examples) |
+| [`camera-direction`](skills/camera-direction/SKILL.md) | 프레이밍, 카메라 이동, 렌즈·초점, 장면 연속성 | [카메라 연출](examples/camera-direction/README.md#individual-studies) · [조합](examples/camera-direction/README.md#combination-examples) |
+| [`multiplane-animation`](skills/multiplane-animation/SKILL.md) | 2.5D 공간, 패럴랙스, 레이어 가림, 공간 타이포그래피, 조명 | [공간 연출](examples/multiplane-animation/README.md#individual-techniques) · [조합](examples/multiplane-animation/README.md#combination-techniques) |
+| [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | 손그림·생성 이펙트, 궤적, 글린트, 파티클, 셰이더와 합성 | [VFX 갤러리](examples/animation-vfx-direction/README.md) · [개선 전후 비교](examples/animation-vfx-direction/studio/README.md) |
+| [`typography-direction`](skills/typography-direction/SKILL.md) | JIZURA 기반 한·일·영 가사 모션, 자막, 가라오케, 공간 타이포그래피 | [타이포그래피 연출](examples/typography-direction/README.md#individual-examples) · [조합](examples/typography-direction/README.md#combination-examples) |
 
-| Directional Smear | Panel Relay | 2.5D 멀티플레인 |
-|---|---|---|
-| <img src="examples/pose-transitions/directional-smear.gif" width="210" alt="짧은 색 잔상으로 진행 방향을 보여주는 Directional Smear"> | <img src="examples/pose-transitions/panel-relay.gif" width="210" alt="만화 패널이 밀려오며 다음 포즈로 넘어가는 Panel Relay"> | <img src="examples/pose-transitions/multiplane.gif" width="210" alt="전경과 후경이 다른 속도로 움직이는 2.5D 무대"> |
-| 포즈를 바꿀 때 색 잔상으로 움직임의 방향을 보여줍니다. | 양쪽 패널을 잠깐 함께 보여주며 시선을 다음 포즈로 넘깁니다. | 전경과 후경의 움직임 차이로 공간감을 만듭니다. |
-
-| 조명 큐 | 타이포그래피 | 반복 모티프의 형태 변형 |
-|---|---|---|
-| <img src="examples/pose-transitions/lighting-cue.gif" width="210" alt="캐릭터와 바닥 위를 조명이 지나가며 포즈를 드러내는 장면"> | <img src="examples/pose-transitions/typography.gif" width="210" alt="포즈에 맞춰 한글 문구가 나타나는 타이포그래피 장면"> | <img src="examples/pose-transitions/motif-morph.gif" width="210" alt="십자와 하트, 별을 오가는 그래픽 형태 변형"> |
-| 빛의 방향과 밝기로 포즈마다 다른 분위기를 줍니다. | 몸짓에 맞춰 짧은 창작 문구를 움직입니다. | 십자가 하트와 별을 거쳐 다시 십자로 돌아옵니다. |
-
-GIF는 무음 미리보기입니다. 연결된 MP4에는 스테레오 효과음이 들어 있습니다. [기법별 제작 가이드](skills/pose-transition-direction/references/transition-techniques.md) · [전환 타이밍과 검증 기록](examples/README.md#mv-transitions)
-
-### 조합 예제
-
-| 2.5D 무대 + 조명 큐 |
-|---|
-| <img src="examples/pose-transitions/combinations/multiplane-lighting-cue.gif" width="210" alt="카메라로 무대 공간을 열면서 조명으로 포즈를 강조하는 조합"> |
-| 카메라가 무대의 깊이를 보여주고, 조명이 포즈와 바닥 접점에 시선을 모읍니다. |
-
-### 16:9 카메라 예제
-
-| 돌리와 줌 비교 | 휩 추적 + Directional Smear |
-|---|---|
-| <img src="examples/camera-direction/dolly-vs-zoom.gif" width="280" alt="같은 인물 크기에서 돌리와 줌의 원근 차이를 비교한 영상"> | <img src="examples/camera-direction/combinations/whip-smear.gif" width="280" alt="점프 때 카메라 휩과 짧은 방향성 잔상을 조합한 영상"> |
-| [MP4](examples/camera-direction/dolly-vs-zoom.mp4) | [MP4](examples/camera-direction/combinations/whip-smear.mp4) |
-
-[개별 카메라 예제 7개, 조합 예제 2개, 렌더링 재현 방법](examples/camera-direction/README.md)
-
-### 16:9 멀티플레인 예제
-
-| 빌보드와 3D 카드 | 플라이 스루 + 조명 큐 |
-|---|---|
-| <img src="examples/multiplane-animation/billboard-cards.gif" width="280" alt="정면을 유지하는 미쿠와 독립적으로 회전하는 3D 카드"> | <img src="examples/multiplane-animation/combinations/fly-lighting.gif" width="280" alt="보랏빛 아치 사이를 통과해 따뜻한 조명을 받는 미쿠에게 다가가는 장면"> |
-
-[개별 GIF 7개, 조합 GIF 2개, 렌더링 재현 방법](examples/multiplane-animation/README.md)
-
-### 16:9 애니메이션 VFX 예제
-
-| Daylight Ribbon | Afterglow Glint |
-|---|---|
-| <img src="examples/animation-vfx-direction/studio/media/daylight/hybrid.gif" width="320" alt="햇살이 드는 바닷가 테라스에서 분홍 리본과 꽃잎 사이로 착지하는 미쿠"> | <img src="examples/animation-vfx-direction/studio/media/afterglow/hybrid.gif" width="320" alt="해질녘 온실에서 윙크하는 미쿠와 진주빛 리본, 은은한 글린트"> |
-| 착지에 맞춰 펼쳐지는 리본 작화와 반짝임 | GLSL 진주광, 국소 블룸, 포일 조각과 JIZURA 후속 글린트 |
-
-[도형 시안과 개선본 GIF 비교, FHD PNG, 에셋 프롬프트와 재현 방법](examples/animation-vfx-direction/studio/README.md)
-
-| 손그림 물보라 | 리듬 그래픽 | 멀티플레인 카메라 + 궤적 |
-|---|---|---|
-| <img src="examples/animation-vfx-direction/drawn-splash.gif" width="220" alt="착지할 때 펼쳐지는 손그림 물보라와 물방울"> | <img src="examples/animation-vfx-direction/graphic-rhythm.gif" width="220" alt="JIZURA의 삼각형과 원형 마스크로 전환되는 포즈"> | <img src="examples/animation-vfx-direction/combinations/parallax-trail.gif" width="220" alt="멀티플레인 무대가 움직이면서 미쿠 앞뒤를 지나는 빛의 궤적"> |
-
-[개별 GIF 8개, 조합 GIF 2개, 소스 코드와 렌더링 재현 방법](examples/animation-vfx-direction/README.md)
-
-### 16:9 타이포그래피 예제
-
-| 일본어 세로쓰기 | 한국어 가라오케 | 멀티플레인 카메라 + 공간 타이포 |
-|---|---|---|
-| <img src="examples/typography-direction/vertical-verse.gif" width="220" alt="달빛 무대 위 일본어 세로쓰기 가사"> | <img src="examples/typography-direction/caption-karaoke.gif" width="220" alt="고정된 영문 번역 위로 색이 차오르는 한국어 가사"> | <img src="examples/typography-direction/combinations/type-on-stage.gif" width="220" alt="미쿠 뒤의 멀티플레인 무대에 붙은 일본어와 영어 간판"> |
-
-[개별 GIF 8개, 조합 GIF 2개, 소스 코드와 렌더링 재현 방법](examples/typography-direction/README.md)
-
-### 리미티드 애니메이션 루프
-
-| 캐릭터 춤 | 펠트 나방 날갯짓 |
-|---|---|
-| <img src="examples/dance/animation.gif" width="190" alt="투명 배경의 4장 캐릭터 춤 루프"> | <img src="examples/moth/animation.gif" width="255" alt="투명 배경의 4장 펠트 나방 루프"> |
-| 4장, 780 ms. 좌우 접지점을 바꾸고 강세 포즈를 길게 유지합니다. | 4장, 450 ms. 몸통을 안정적으로 유지하며 날개 실루엣을 바꿉니다. |
-
-### 사용한 레퍼런스 이미지
-
-| 즌다몬 | 하츠네 미쿠 |
-|---|---|
-| <img src="examples/references/dance-reference.png" width="150" alt="Imagen으로 생성한 완두콩 모양 귀와 말린 꼬리의 즌다몬 레퍼런스"> | <img src="examples/references/pose-transition-reference.png" width="180" alt="Imagen으로 생성한 분홍 배경과 청록색 트윈테일의 하츠네 미쿠 레퍼런스"> |
-| 춤 포즈 네 장의 레퍼런스. [입력 PNG](examples/references/dance-reference.png) | 개별·조합 전환 예제에 공통으로 쓰인 다섯 포즈의 레퍼런스. [입력 PNG](examples/references/pose-transition-reference.png) |
-
-두 레퍼런스는 저장소 운영자가 Google Imagen으로 생성했습니다. 펠트 나방은 텍스트 설명으로 생성했습니다. [예제 제작 기록](examples/README.md)
+[전체 예제 색인과 에셋 출처](examples/README.md)
 
 ## Codex 설치와 호출
 
@@ -136,6 +71,7 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | VFX 예제 렌더링 | Node.js 22 이상, `@napi-rs/canvas` 1.2.1, FFmpeg. **Manga Focus**와 **Graphic Rhythm**은 특정 리비전의 JIZURA(MIT)도 사용합니다. [재현 방법](examples/animation-vfx-direction/README.md#reproduce-the-gifs) · [의존성 라이선스](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
 | 일러스트 기반 VFX 예제 렌더링 | PixiJS 8.21.0, PixiJS Filters 6.1.5, GLSL, GSAP 3.15.1, 지정 리비전의 JIZURA, 로컬 Chromium, Node.js 22 이상, FFmpeg를 사용합니다. PNG 에셋을 함께 제공합니다. [재현 방법과 버전](examples/animation-vfx-direction/studio/README.md#tools-and-reproduction) · [의존성 라이선스](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
 | 타이포그래피 예제 렌더링 | JIZURA v0.14.0(MIT), Node.js 22 이상, `@napi-rs/canvas` 1.2.1, FFmpeg, 리비전을 고정한 OFL 서체 네 종. [재현 방법](examples/typography-direction/README.md#reproduce-the-gifs) · [의존성 및 라이선스](skills/typography-direction/references/jizura.md#what-the-local-experiments-validate) |
+| 창문에 걸린 봄노래 렌더링 | Python, Pillow, NumPy, OpenCV, Node.js, 지정 리비전의 JIZURA, FFmpeg. [재현 방법](examples/music-videos/spring-through-the-window/README.ko.md#재현) |
 
 스킬과 로컬 도구는 별도 유료 API, API 키, 외부 MCP 연결을 요구하지 않습니다.
 

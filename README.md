@@ -1,102 +1,37 @@
-# Limited Animation Skills
+# Limited Animation MV Skills
 
 [한국어](README.ko.md)
 
-Six Agent Skills for making expressive character animation from a small set of drawings. Direct poses, transitions, camera, 2.5D sets, visual effects, and typography for character loops and anime or Vocaloid music videos.
+Six Agent Skills for creating anime and Vocaloid music videos from a small set of drawings. Use them together to direct character acting, pose transitions, camera, layered sets, visual effects, and lyric typography.
 
-| Skill | Use it for | Output |
+## Featured MV
+
+### Spring Through the Window
+
+A 30-second silent MV. The camera tracks right as Hatsune Miku walks behind the windows. The window frames, character, and Japanese lyrics move on separate layers. A drifting leaf leads to a cat in a tree and their overhead encounter.
+
+[<img src="examples/music-videos/spring-through-the-window/poster.jpg" alt="Play Spring Through the Window, with Miku and a cat exchanging glances under pink leaves" width="800">](examples/music-videos/spring-through-the-window/spring-through-the-window.mp4)
+
+[Watch the MP4](examples/music-videos/spring-through-the-window/spring-through-the-window.mp4) · [Shot breakdown and reproduction](examples/music-videos/spring-through-the-window/README.md)
+
+1920 × 1080 · 30 fps · 30 seconds · silent
+
+| Input 1 · School corridor | Input 2 · Cat in a tree | Input 3 · Overhead encounter |
 |---|---|---|
-| [`limited-animation`](skills/limited-animation/SKILL.md) | Art direction, reference consistency, pose planning, registration, and exposure timing | Transparent PNG drawings, GIF and APNG previews, and a render QA report |
-| [`pose-transition-direction`](skills/pose-transition-direction/SKILL.md) | MV pose transitions, grounded bounce, anticipation, follow-through, graphics, and sound cues | A shot-by-shot transition plan and a local spring-curve sampler |
-| [`camera-direction`](skills/camera-direction/SKILL.md) | Shot size, staging, dynamic camera, parallax, lens and focus, camera timing, and shot continuity | A framing and camera plan, with separate reproducible 16:9 studies |
-| [`multiplane-animation`](skills/multiplane-animation/SKILL.md) | 2.5D set construction, projected art, 3D cards, occlusion, spatial type, depth maps, and lighting | A spatial layout and layer plan, with reproducible 16:9 studies |
-| [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | Flat anime VFX art direction, drawn and generated sprite assets, manga effects, irregular trails, glints, light, and shader treatments | Cue and layer design, alpha-asset workflow, and reproducible 16:9 studies |
-| [`typography-direction`](skills/typography-direction/SKILL.md) | Japanese, Korean and English lettering, lyric motion, subtitles, karaoke, and spatial type with JIZURA | A typography and cue plan, with reproducible 16:9 studies |
+| [<img src="examples/music-videos/spring-through-the-window/assets/16623.png" width="250" alt="Miku behind the school corridor windows">](examples/music-videos/spring-through-the-window/assets/16623.png) | [<img src="examples/music-videos/spring-through-the-window/assets/16624.png" width="250" alt="A cat on a branch surrounded by pink leaves">](examples/music-videos/spring-through-the-window/assets/16624.png) | [<img src="examples/music-videos/spring-through-the-window/assets/16625.png" width="250" alt="Overhead view of Miku and the cat">](examples/music-videos/spring-through-the-window/assets/16625.png) |
 
-## Examples
+## Skill galleries
 
-### One set of five poses, nine MV techniques
-
-| Soft Spring | Ribbon Reveal | Beat Pop |
+| Agent Skill | Use it for | GIF examples |
 |---|---|---|
-| <img src="examples/pose-transitions/soft-spring.gif" width="210" alt="Soft Spring with a grounded bounce and delayed hair motion"> | <img src="examples/pose-transitions/ribbon-reveal.gif" width="210" alt="Ribbon Reveal with a graphic wipe over the pose change"> | <img src="examples/pose-transitions/beat-pop.gif" width="210" alt="Beat Pop with quick cuts and a strong final accent"> |
-| Grounded compression, gentle recoil, and delayed hair movement. | A ribbon covers two pose swaps. The jump and landing stay visible. | Pose changes follow a beat grid, with the strongest accent on the final pose. |
-| [60 fps MP4 with sound](examples/pose-transitions/soft-spring-60fps.mp4) | [60 fps MP4 with sound](examples/pose-transitions/ribbon-reveal-60fps.mp4) | [60 fps MP4 with sound](examples/pose-transitions/beat-pop-60fps.mp4) |
+| [`limited-animation`](skills/limited-animation/SKILL.md) | Character direction, posing, registration, held drawings and exposure timing | [Dance and felt moth loops](examples/limited-animation/README.md) |
+| [`pose-transition-direction`](skills/pose-transition-direction/SKILL.md) | Soft Spring, Ribbon Reveal, Beat Pop, and other pose-change treatments | [Nine techniques](examples/pose-transitions/README.md#individual-examples) · [Combination](examples/pose-transitions/README.md#combination-examples) |
+| [`camera-direction`](skills/camera-direction/SKILL.md) | Staging, shot size, camera paths, lens and focus, and continuity | [Camera studies](examples/camera-direction/README.md#individual-studies) · [Combinations](examples/camera-direction/README.md#combination-examples) |
+| [`multiplane-animation`](skills/multiplane-animation/SKILL.md) | 2.5D set construction, parallax, occlusion, spatial type, and lighting | [Spatial studies](examples/multiplane-animation/README.md#individual-techniques) · [Combinations](examples/multiplane-animation/README.md#combination-techniques) |
+| [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | Drawn and generated effects, trails, glints, particles, shaders and layered compositing | [VFX gallery](examples/animation-vfx-direction/README.md) · [Before and after GIFs](examples/animation-vfx-direction/studio/README.md) |
+| [`typography-direction`](skills/typography-direction/SKILL.md) | Japanese, Korean and English lyric animation, subtitles, karaoke and spatial type with JIZURA | [Typography studies](examples/typography-direction/README.md#individual-examples) · [Combinations](examples/typography-direction/README.md#combination-examples) |
 
-| Directional Smear | Panel Relay | 2.5D Multiplane |
-|---|---|---|
-| <img src="examples/pose-transitions/directional-smear.gif" width="210" alt="Directional Smear using short colored silhouette trails"> | <img src="examples/pose-transitions/panel-relay.gif" width="210" alt="Panel Relay with one illustrated panel sliding into the next"> | <img src="examples/pose-transitions/multiplane.gif" width="210" alt="2.5D Multiplane with foreground and background depth"> |
-| Short colored trails carry the pose along its direction of travel. | Separate illustrated panels pass focus from one pose to the next. | Near and far layers move at different speeds around a grounded character. |
-
-| Lighting Cue | Typography | Motif Morph |
-|---|---|---|
-| <img src="examples/pose-transitions/lighting-cue.gif" width="210" alt="A spotlight moves across the character and stage"> | <img src="examples/pose-transitions/typography.gif" width="210" alt="Animated Korean cue words accompany the changing poses"> | <img src="examples/pose-transitions/motif-morph.gif" width="210" alt="A recurring graphic changes between a cross, heart and star"> |
-| A stage light changes how each pose reads. | Short authored words accent the gestures. | A cross changes to a heart, a star, and back to a cross. |
-
-The GIFs are silent previews. The linked MP4s include stereo effects. [Technique recipes](skills/pose-transition-direction/references/transition-techniques.md) · [Example timings and verification](examples/README.md#mv-transitions)
-
-### Combination examples
-
-| 2.5D Multiplane + Lighting Cue |
-|---|
-| <img src="examples/pose-transitions/combinations/multiplane-lighting-cue.gif" width="210" alt="A camera moves through layered stage elements while the spotlight tracks the character"> |
-| The camera opens up the stage while the light guides attention to each pose and its contact with the floor. |
-
-### 16:9 camera studies
-
-| Dolly vs. Zoom | Whip Follow + Directional Smear |
-|---|---|
-| <img src="examples/camera-direction/dolly-vs-zoom.gif" width="280" alt="Side-by-side dolly and zoom comparison with the same subject size"> | <img src="examples/camera-direction/combinations/whip-smear.gif" width="280" alt="A fast camera move and short directional smear combine around the jump"> |
-| [MP4](examples/camera-direction/dolly-vs-zoom.mp4) | [MP4](examples/camera-direction/combinations/whip-smear.mp4) |
-
-[All seven individual camera studies, two combination studies, and reproduction steps](examples/camera-direction/README.md)
-
-### 16:9 multiplane animation studies
-
-| Billboards and Cards | Fly-through + Lighting Cue |
-|---|---|
-| <img src="examples/multiplane-animation/billboard-cards.gif" width="280" alt="Front-readable Miku and independently rotating 3D cards"> | <img src="examples/multiplane-animation/combinations/fly-lighting.gif" width="280" alt="Purple arches give way to a warm spotlight on Miku"> |
-
-[Seven individual GIFs, two combination GIFs, and render instructions](examples/multiplane-animation/README.md)
-
-### 16:9 animation VFX studies
-
-| Daylight Ribbon | Afterglow Glint |
-|---|---|
-| <img src="examples/animation-vfx-direction/studio/media/daylight/hybrid.gif" width="320" alt="Miku lands amid a painted ribbon and rose petals on a sunlit seaside terrace"> | <img src="examples/animation-vfx-direction/studio/media/afterglow/hybrid.gif" width="320" alt="Miku winks inside a dusk greenhouse as a pearlescent ribbon and soft glints follow"> |
-| Painted ribbon and glint exposures after a spring landing | Localized GLSL iridescence, bloom, foil and a JIZURA after-glint |
-
-[Procedural and illustrated GIF comparisons, FHD PNGs, asset prompts, and render instructions](examples/animation-vfx-direction/studio/README.md)
-
-| Drawn Splash | Graphic Rhythm | Multiplane Camera + Orbital Trail |
-|---|---|---|
-| <img src="examples/animation-vfx-direction/drawn-splash.gif" width="220" alt="Miku lands into drawn splash shapes and droplets"> | <img src="examples/animation-vfx-direction/graphic-rhythm.gif" width="220" alt="JIZURA triangles and circular reveals mark the pose changes"> | <img src="examples/animation-vfx-direction/combinations/parallax-trail.gif" width="220" alt="A trail passes both behind and in front of Miku on a sliding multiplane stage"> |
-
-[Eight individual GIFs, two combination GIFs, source code, and render instructions](examples/animation-vfx-direction/README.md)
-
-### 16:9 typography studies
-
-| Vertical Verse | Caption Karaoke | Multiplane Camera + Spatial Type |
-|---|---|---|
-| <img src="examples/typography-direction/vertical-verse.gif" width="220" alt="Vertical Japanese verse on a moonlit stage"> | <img src="examples/typography-direction/caption-karaoke.gif" width="220" alt="A Korean lyric highlights above its fixed English translation"> | <img src="examples/typography-direction/combinations/type-on-stage.gif" width="220" alt="A Japanese and English sign sits on the multiplane set behind Miku"> |
-
-[Eight individual GIFs, two combination GIFs, source code, and render instructions](examples/typography-direction/README.md)
-
-### Limited animation loops
-
-| Dance loop | Felt moth wingbeat |
-|---|---|
-| <img src="examples/dance/animation.gif" width="190" alt="Transparent four-drawing anime dance loop"> | <img src="examples/moth/animation.gif" width="255" alt="Transparent four-drawing felt moth wingbeat"> |
-| Four drawings, 780 ms. Alternating foot contacts and held accents. | Four drawings, 450 ms. A steady body and changing wing silhouettes. |
-
-### Input reference images
-
-| Zundamon | Hatsune Miku |
-|---|---|
-| <img src="examples/references/dance-reference.png" width="150" alt="Imagen-generated Zundamon reference with pod-shaped ears and a curled tail"> | <img src="examples/references/pose-transition-reference.png" width="180" alt="Imagen-generated Hatsune Miku reference with teal twin-tails on a pink background"> |
-| Reference for the four dance poses. [Input PNG](examples/references/dance-reference.png) | Reference for the five poses shared across the individual and combination examples. [Input PNG](examples/references/pose-transition-reference.png) |
-
-The repository owner generated both reference images with Google Imagen. The felt moth was generated from a text description. [Example notes](examples/README.md)
+[Example index and artwork credits](examples/README.md)
 
 ## Install in Codex
 
@@ -136,6 +71,7 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | Render the VFX studies | Node.js 22+, `@napi-rs/canvas` 1.2.1, and FFmpeg. Manga Focus and Graphic Rhythm also use a pinned JIZURA checkout (MIT). [Reproduction steps](examples/animation-vfx-direction/README.md#reproduce-the-gifs) · [Dependency licenses](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
 | Render the illustrated VFX studies | PixiJS 8.21.0, PixiJS Filters 6.1.5, GLSL, GSAP 3.15.1, pinned JIZURA, local Chromium, Node.js 22+ and FFmpeg. PNG assets are included. [Reproduction and versions](examples/animation-vfx-direction/studio/README.md#tools-and-reproduction) · [Dependency licenses](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
 | Render the typography studies | JIZURA v0.14.0 (MIT), Node.js 22+, `@napi-rs/canvas` 1.2.1, FFmpeg, and four pinned OFL fonts. [Reproduction steps](examples/typography-direction/README.md#reproduce-the-gifs) · [Dependencies and licenses](skills/typography-direction/references/jizura.md#what-the-local-experiments-validate) |
+| Render Spring Through the Window | Python, Pillow, NumPy, OpenCV, Node.js, pinned JIZURA, and FFmpeg. [Reproduction steps](examples/music-videos/spring-through-the-window/README.md#reproduce) |
 
 The packaged skills and scripts require no separate paid API, API key, or external MCP connection.
 

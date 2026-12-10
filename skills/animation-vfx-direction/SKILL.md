@@ -25,7 +25,7 @@ Give the effect a dramatic job. It can make weight or direction readable, show t
 | Choosing a stack, integrating JIZURA, reusing primitives, and license checks | [Implementation routes](references/implementation.md) |
 | Anime effects, sakuga, manga, and MV craft sources | [Production research](references/research.md) |
 
-The paired scene studies show how a code sketch and an authored raster, sprite, and shader treatment can share one layout and cue plan. [Repository examples](https://github.com/asa9874/limited-animation-skills/blob/main/examples/animation-vfx-direction/studio/README.md)
+The paired scene studies show how a code sketch and an authored raster, sprite, and shader treatment can share one layout and cue plan. [Repository examples](https://github.com/asa9874/limited-animation-mv-skills/blob/main/examples/animation-vfx-direction/studio/README.md)
 
 ## Coordinate with the other skills
 
