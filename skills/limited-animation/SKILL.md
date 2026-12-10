@@ -28,3 +28,5 @@ Act as the animator. Use the fewest drawings that clearly convey the requested a
 Consult [research notes](references/research.md) when matching a production approach or checking a format choice.
 
 When working with `camera-direction`, hand over cel IDs, exposure timings, source-space landmarks, and safe art margins. Use a shared timeline so the camera can frame the action while preserving the chosen exposure.
+
+When working with `multiplane-animation`, deliver registered RGBA cels, separated moving parts where needed, and the support point or authored lift for each drawing. The spatial pass places those assets on the set and resolves occlusion and contact shadows.

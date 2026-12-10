@@ -50,6 +50,8 @@ Each technique works with a set of held poses or transparent cels. Use the suppl
 
 **Check.** The scene reads in layers without exposing unintended borders. Check the face and hand against nearby foreground objects. Inspect foot contact during the camera move and after each cut.
 
+Use this treatment for the pose and its reveal. When a shot needs reconstructed hidden surfaces, spatial cards, or world-space occlusion and light receivers, use `multiplane-animation` for scene construction and share the pose, coverage, and light cues.
+
 ## Lighting Cue
 
 **Setup.** Choose two or more purposeful lighting states and a light direction. Make separate controls for the background, the character's fill and rim, and the floor pool or cast shadow.

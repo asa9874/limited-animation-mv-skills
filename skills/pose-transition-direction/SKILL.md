@@ -53,3 +53,5 @@ Build a plain blocking pass and a styled pass. If the user requests alternate tr
 Read [research and evaluation](references/research.md) for sources and their application.
 
 When working with `camera-direction`, hand over the pose-swap frames, subject path, contact timing, and any wipe or smear direction. Check those effects against the projected motion and framing from the shared camera.
+
+When working with `multiplane-animation`, keep pose swaps, the lead accent, and the graphic handoff on the transition timeline. Hand off the subject path, contact events, and coverage windows for stage placement, depth-sorted cards, foreground occlusion, and lighting on set surfaces.

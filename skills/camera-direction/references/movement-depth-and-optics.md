@@ -24,6 +24,8 @@ With a pinhole camera, projected coordinates in camera space satisfy `u = cx + f
 
 Check an extreme frame before building a long move. Pad or extend edges and hidden areas that will be revealed. Register the feet and ground mark in the same world location. Give cast shadows their receiving plane, keep foreground occlusion coherent, and avoid moving the figure's ground point by scaling around the canvas center. A larger angle change can call for painted side layers, a set projection, or a new cel.
 
+Use `multiplane-animation` for the spatial build when the move needs reconstructed regions, separate oriented cards, or depth-aware compositing. Share the camera path, lens, size target, and focus intent so the set can be tested at the planned extremes.
+
 For a **parallax + lighting** combination, choose the scene position of the light, synchronize its apparent floor pool with the floor projection, and keep the actor grade or beam response consistent with that light. Review the moving shot with an exaggerated depth pass, then restore the intended separation.
 
 ## Lens and focus

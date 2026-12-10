@@ -2,13 +2,14 @@
 
 [English](README.md)
 
-적은 수의 작화로 표현력 있는 2D 캐릭터 애니메이션을 만드는 세 가지 Agent Skill입니다. 캐릭터 루프와 일본 애니메이션·보컬로이드 MV에 필요한 작화, 포즈 전환, 카메라를 설계합니다.
+적은 수의 작화로 표현력 있는 캐릭터 애니메이션을 만드는 네 가지 Agent Skill입니다. 캐릭터 루프와 일본 애니메이션·보컬로이드 MV에 필요한 작화, 포즈 전환, 카메라, 2.5D 공간을 설계합니다.
 
 | 스킬 | 쓰는 상황 | 결과물 |
 |---|---|---|
 | [`limited-animation`](skills/limited-animation/SKILL.md) | 레퍼런스에 맞춘 캐릭터 작화, 포즈 설계, 기준점 정렬, 노출 시간 결정 | 투명 PNG 작화, GIF·APNG 미리보기, 출력 검증 기록 |
 | [`pose-transition-direction`](skills/pose-transition-direction/SKILL.md) | MV 포즈 전환, 접지와 바운스, 예비 동작과 후속 움직임, 그래픽·효과음 타이밍 | 컷별 연출안과 프레임 단위 스프링 곡선 계산 도구 |
 | [`camera-direction`](skills/camera-direction/SKILL.md) | 숏 크기·앵글, 구도, 동적 카메라, 패럴랙스, 렌즈·초점, 타이밍과 숏 연속성 | 카메라 연출안과 별도로 재현 가능한 16:9 시연 |
+| [`multiplane-animation`](skills/multiplane-animation/SKILL.md) | 2.5D 세트 구축, 일러스트 투영, 3D 카드, 가림, 공간 타이포, 깊이맵과 조명 | 공간과 레이어 설계, 재현 가능한 16:9 시연 |
 
 ## 제작 예제
 
@@ -48,6 +49,14 @@ GIF는 무음 미리보기입니다. 연결된 MP4에는 스테레오 효과음�
 
 [개별 카메라 예제 7개, 조합 예제 2개, 렌더링 재현 방법](examples/camera-direction/README.md)
 
+### 16:9 멀티플레인 예제
+
+| 빌보드와 3D 카드 | 플라이 스루 + 조명 큐 |
+|---|---|
+| <img src="examples/multiplane-animation/billboard-cards.gif" width="280" alt="정면을 유지하는 미쿠와 독립적으로 회전하는 3D 카드"> | <img src="examples/multiplane-animation/combinations/fly-lighting.gif" width="280" alt="보랏빛 아치 사이를 통과해 따뜻한 조명을 받는 미쿠에게 다가가는 장면"> |
+
+[개별 GIF 7개, 조합 GIF 2개, 렌더링 재현 방법](examples/multiplane-animation/README.md)
+
 ### 리미티드 애니메이션 루프
 
 | 캐릭터 춤 | 펠트 나방 날갯짓 |
@@ -66,7 +75,7 @@ GIF는 무음 미리보기입니다. 연결된 MP4에는 스테레오 효과음�
 
 ## Codex 설치와 호출
 
-`skills/`에서 필요한 스킬 폴더를 작업 프로젝트의 `.agents/skills/`에 복사합니다. 작화·포즈 전환·카메라를 한 흐름에서 쓰려면 세 폴더를 모두 복사합니다. 해당 프로젝트의 Codex 채팅에서 스킬 이름을 멘션합니다. [Codex 스킬 탐색 위치](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+`skills/`에서 필요한 스킬 폴더를 작업 프로젝트의 `.agents/skills/`에 복사합니다. 작화·포즈 전환·카메라·공간 연출을 한 흐름에서 쓰려면 네 폴더를 모두 복사합니다. 해당 프로젝트의 Codex 채팅에서 스킬 이름을 멘션합니다. [Codex 스킬 탐색 위치](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
 > $limited-animation으로 이 캐릭터가 손을 흔드는 투명 애니메이션을 만들어줘. 눈을 깜빡일 때 몸은 유지하고, 손짓의 강세가 읽히게 해줘. RGBA PNG와 APNG로 내보내줘.
 
@@ -75,6 +84,8 @@ GIF는 무음 미리보기입니다. 연결된 MP4에는 스테레오 효과음�
 > $pose-transition-direction으로 2.5D 멀티플레인과 조명 큐를 조합해줘. 전경과 후경의 깊이를 달리하고, 카메라가 움직일 때도 바닥 조명과 접지 그림자가 이어지게 해줘.
 
 > $camera-direction으로 후렴의 16:9 카메라를 설계해줘. 정면 작화를 유지하고, 점프에서 카메라를 뒤로 빼며 무대를 보여줘. 동작 중 컷을 바꿀 때 진행 방향을 이어줘.
+
+> $multiplane-animation으로 이 작화에 맞는 16:9 무대를 구성해줘. 아치가 캐릭터 주변을 스쳐 지나가게 하고 가사는 무대 안 캐릭터 뒤에 배치해줘. 마지막 포즈에 맞춰 바닥 조명을 밝혀줘.
 
 ## 로컬 도구 실행
 
@@ -104,7 +115,8 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | MV 전환 기본 기법과 조합 | [기법별 제작 가이드](skills/pose-transition-direction/references/transition-techniques.md) |
 | 노출 타이밍, 변형, 스프링 곡선 | [모션 제작 가이드](skills/pose-transition-direction/references/motion-playbook.md) |
 | 프레이밍, 카메라 움직임, 렌즈·초점, 숏 연속성 | [카메라 연출 스킬과 가이드](skills/camera-direction/SKILL.md) |
-| 조사와 출처 | [리미티드 애니메이션](skills/limited-animation/references/research.md) · [포즈 전환](skills/pose-transition-direction/references/research.md) · [카메라 연출](skills/camera-direction/references/research.md) |
+| 공간 구성, 깊이와 가림, 2.5D 효과 | [멀티플레인 애니메이션 스킬과 가이드](skills/multiplane-animation/SKILL.md) |
+| 조사와 출처 | [리미티드 애니메이션](skills/limited-animation/references/research.md) · [포즈 전환](skills/pose-transition-direction/references/research.md) · [카메라 연출](skills/camera-direction/references/research.md) · [멀티플레인 애니메이션](skills/multiplane-animation/references/research.md) |
 
 ## 라이선스
 

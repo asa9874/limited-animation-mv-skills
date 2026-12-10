@@ -59,6 +59,10 @@ The Panel Relay times mark the center of each panel handoff. The repository incl
 
 The same five Miku cels are used in seven individual 16:9 camera studies and two combinations. [Camera GIFs, MP4s, and reproduction commands](camera-direction/README.md)
 
+## Multiplane animation studies
+
+The five Miku cels also appear in nine 16:9 spatial studies with new sets and props. The individual shots cover parallax, billboards and 3D cards, a fly-through, spatial type and particles, focus, a depth map, and a clean plate. Two shots combine spatial direction with Panel Relay and Lighting Cue. [Multiplane GIFs and reproduction commands](multiplane-animation/README.md)
+
 ## 한국어 안내
 
 춤 예제에는 **즌다몬**, MV 전환 예제에는 **하츠네 미쿠** 이미지를 사용했습니다. 두 레퍼런스는 저장소 운영자가 Google Imagen으로 생성했습니다. 펠트 나방은 텍스트 설명으로 생성했습니다. MIT 라이선스는 자체 코드와 스킬 문서에 적용하며, 레퍼런스·예제 작화·완성 미디어는 적용 범위에서 제외합니다.
@@ -66,3 +70,5 @@ The same five Miku cels are used in seven individual 16:9 camera studies and two
 춤과 나방 루프는 제공한 PNG와 노출표로 위 명령을 실행해 재현할 수 있습니다. 위 표에서 MV 전환 기본 기법 아홉 가지와 조합 예제 한 가지의 GIF를 확인할 수 있습니다. 처음 세 기법에는 60fps MP4도 제공됩니다. [GIF 갤러리가 있는 한국어 README](../README.ko.md)
 
 같은 미쿠 작화를 활용한 카메라 연출은 [16:9 카메라 예제](camera-direction/README.md)에서 개별·조합 GIF와 MP4, 재현 방법을 확인할 수 있습니다.
+
+같은 작화에 새 배경과 소품을 합성한 16:9 공간 연출은 개별 7편과 조합 2편으로 구성됩니다. [멀티플레인 GIF와 재현 방법](multiplane-animation/README.md)
