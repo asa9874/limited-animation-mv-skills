@@ -19,7 +19,7 @@ Two Agent Skills for making expressive 2D character animation from a small set o
 | Grounded compression, gentle recoil, and delayed hair movement. | A ribbon covers two pose swaps. The jump and landing stay visible. | Pose changes follow a beat grid, with the strongest accent on the final pose. |
 | [60 fps MP4 with sound](examples/pose-transitions/soft-spring-60fps.mp4) | [60 fps MP4 with sound](examples/pose-transitions/ribbon-reveal-60fps.mp4) | [60 fps MP4 with sound](examples/pose-transitions/beat-pop-60fps.mp4) |
 
-The GIFs are silent previews. The MP4s include stereo effects. [Transition timing and verification](skills/pose-transition-direction/references/worked-example.md)
+The GIFs are silent previews. The MP4s include stereo effects. [Transition timing and verification](examples/README.md#mv-transitions)
 
 ### Limited animation loops
 
@@ -30,12 +30,12 @@ The GIFs are silent previews. The MP4s include stereo effects. [Transition timin
 
 ### Input reference images
 
-| Dance loop | Soft Spring, Ribbon Reveal, and Beat Pop |
+| Zundamon | Hatsune Miku |
 |---|---|
-| <img src="examples/references/dance-reference.png" width="150" alt="User-provided green character with pod-shaped ears and a curled tail"> | <img src="examples/references/pose-transition-reference.png" width="180" alt="User-provided teal twin-tailed chibi idol on a pink background"> |
-| The user supplied this image as the character and rendering reference for the four dance poses. [Original PNG](examples/references/dance-reference.png) | The user supplied this image as the character and style reference for the five pose drawings shared by all three edits. [Original PNG](examples/references/pose-transition-reference.png) |
+| <img src="examples/references/dance-reference.png" width="150" alt="Imagen-generated Zundamon reference with pod-shaped ears and a curled tail"> | <img src="examples/references/pose-transition-reference.png" width="180" alt="Imagen-generated Hatsune Miku reference with teal twin-tails on a pink background"> |
+| Reference for the four dance poses. [Input PNG](examples/references/dance-reference.png) | Reference for the five poses shared by Soft Spring, Ribbon Reveal, and Beat Pop. [Input PNG](examples/references/pose-transition-reference.png) |
 
-The felt moth was generated from a text description. [Production notes and visual checks](examples/PRODUCTION.md)
+The repository owner generated both reference images with Google Imagen. The felt moth was generated from a text description. [Example notes](examples/README.md)
 
 ## Install in Codex
 
@@ -72,3 +72,7 @@ The packaged skills and scripts require no separate paid API, API key, or extern
 | Exposure sheet and encoding checks | [Export tool and JSON manifest](skills/limited-animation/references/tools.md) |
 | Eight MV transition techniques | [Motion playbook](skills/pose-transition-direction/references/motion-playbook.md) |
 | Production research and sources | [Limited animation](skills/limited-animation/references/research.md) · [Pose transitions](skills/pose-transition-direction/references/research.md) |
+
+## License
+
+The original code and skill documentation are available under the [MIT License](LICENSE). The reference images and rendered media have a separate scope. [Example asset credits](examples/README.md#asset-credits)

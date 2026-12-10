@@ -19,7 +19,7 @@
 | 발을 기준으로 몸이 눌렸다 복귀하고 머리끝이 늦게 반응합니다. | 두 번의 포즈 교체는 리본으로 가리고 점프와 착지는 보여줍니다. | 박에 맞춰 포즈를 교체하고 마지막 양손 브이에 가장 큰 강세를 줍니다. |
 | [효과음 포함 60fps MP4](examples/pose-transitions/soft-spring-60fps.mp4) | [효과음 포함 60fps MP4](examples/pose-transitions/ribbon-reveal-60fps.mp4) | [효과음 포함 60fps MP4](examples/pose-transitions/beat-pop-60fps.mp4) |
 
-GIF는 무음 미리보기입니다. MP4에는 스테레오 효과음이 들어 있습니다. [전환 타이밍과 검증 기록](skills/pose-transition-direction/references/worked-example.md)
+GIF는 무음 미리보기입니다. MP4에는 스테레오 효과음이 들어 있습니다. [전환 타이밍과 검증 기록](examples/README.md#mv-transitions)
 
 ### 리미티드 애니메이션 루프
 
@@ -30,12 +30,12 @@ GIF는 무음 미리보기입니다. MP4에는 스테레오 효과음이 들어 
 
 ### 사용한 레퍼런스 이미지
 
-| 캐릭터 춤 | Soft Spring · Ribbon Reveal · Beat Pop |
+| 즌다몬 | 하츠네 미쿠 |
 |---|---|
-| <img src="examples/references/dance-reference.png" width="150" alt="완두콩 모양 귀와 말린 꼬리가 있는 연두색 캐릭터 참고 이미지"> | <img src="examples/references/pose-transition-reference.png" width="180" alt="분홍 배경과 청록색 트윈테일이 있는 치비 아이돌 참고 이미지"> |
-| 사용자가 첨부한 이미지입니다. 춤 작화 네 장에서 캐릭터 디자인과 그림체의 기준으로 사용했습니다. [원본 PNG](examples/references/dance-reference.png) | 사용자가 첨부한 이미지입니다. 세 전환 영상에 공통으로 쓰인 다섯 포즈의 캐릭터와 그림체를 맞추는 데 사용했습니다. [원본 PNG](examples/references/pose-transition-reference.png) |
+| <img src="examples/references/dance-reference.png" width="150" alt="Imagen으로 생성한 완두콩 모양 귀와 말린 꼬리의 즌다몬 레퍼런스"> | <img src="examples/references/pose-transition-reference.png" width="180" alt="Imagen으로 생성한 분홍 배경과 청록색 트윈테일의 하츠네 미쿠 레퍼런스"> |
+| 춤 포즈 네 장의 레퍼런스. [입력 PNG](examples/references/dance-reference.png) | Soft Spring, Ribbon Reveal, Beat Pop에 공통으로 쓰인 다섯 포즈의 레퍼런스. [입력 PNG](examples/references/pose-transition-reference.png) |
 
-펠트 나방은 텍스트 설명으로 생성했습니다. [제작·시각 검수 기록](examples/PRODUCTION.md)
+두 레퍼런스는 저장소 운영자가 Google Imagen으로 생성했습니다. 펠트 나방은 텍스트 설명으로 생성했습니다. [예제 제작 기록](examples/README.md)
 
 ## Codex 설치와 호출
 
@@ -72,3 +72,7 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | 노출표와 인코딩 검증 | [도구와 JSON 명세](skills/limited-animation/references/tools.md) |
 | MV 전환 8가지 기법 | [모션 제작 가이드](skills/pose-transition-direction/references/motion-playbook.md) |
 | 조사와 출처 | [리미티드 애니메이션](skills/limited-animation/references/research.md) · [포즈 전환](skills/pose-transition-direction/references/research.md) |
+
+## 라이선스
+
+저장소의 자체 코드와 스킬 문서에는 [MIT 라이선스](LICENSE)를 적용합니다. 레퍼런스 이미지와 렌더링한 미디어의 적용 범위는 [예제 에셋 출처](examples/README.md#asset-credits)에 표시했습니다.
