@@ -10,7 +10,7 @@ Six Agent Skills for making expressive character animation from a small set of d
 | [`pose-transition-direction`](skills/pose-transition-direction/SKILL.md) | MV pose transitions, grounded bounce, anticipation, follow-through, graphics, and sound cues | A shot-by-shot transition plan and a local spring-curve sampler |
 | [`camera-direction`](skills/camera-direction/SKILL.md) | Shot size, staging, dynamic camera, parallax, lens and focus, camera timing, and shot continuity | A framing and camera plan, with separate reproducible 16:9 studies |
 | [`multiplane-animation`](skills/multiplane-animation/SKILL.md) | 2.5D set construction, projected art, 3D cards, occlusion, spatial type, depth maps, and lighting | A spatial layout and layer plan, with reproducible 16:9 studies |
-| [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | Animated impact frames, hand-drawn and manga effects, motion trails, graphics, light, distortion, and rhythmic compositing | A cue and effects-pass plan, with reproducible 16:9 studies |
+| [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | Flat anime VFX art direction, drawn and generated sprite assets, manga effects, irregular trails, glints, light, and shader treatments | Cue and layer design, alpha-asset workflow, and reproducible 16:9 studies |
 | [`typography-direction`](skills/typography-direction/SKILL.md) | Japanese, Korean and English lettering, lyric motion, subtitles, karaoke, and spatial type with JIZURA | A typography and cue plan, with reproducible 16:9 studies |
 
 ## Examples
@@ -60,6 +60,13 @@ The GIFs are silent previews. The linked MP4s include stereo effects. [Technique
 [Seven individual GIFs, two combination GIFs, and render instructions](examples/multiplane-animation/README.md)
 
 ### 16:9 animation VFX studies
+
+| Daylight Ribbon | Afterglow Glint |
+|---|---|
+| <img src="examples/animation-vfx-direction/studio/media/daylight/hybrid.gif" width="320" alt="Miku lands amid a painted ribbon and rose petals on a sunlit seaside terrace"> | <img src="examples/animation-vfx-direction/studio/media/afterglow/hybrid.gif" width="320" alt="Miku winks inside a dusk greenhouse as a pearlescent ribbon and soft glints follow"> |
+| Painted ribbon and glint exposures after a spring landing | Localized GLSL iridescence, bloom, foil and a JIZURA after-glint |
+
+[Procedural and illustrated GIF comparisons, FHD PNGs, asset prompts, and render instructions](examples/animation-vfx-direction/studio/README.md)
 
 | Drawn Splash | Graphic Rhythm | Multiplane Camera + Orbital Trail |
 |---|---|---|
@@ -127,6 +134,7 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | Render the camera studies | Python 3.10+, Pillow 12, and FFmpeg. [Reproduction steps](examples/camera-direction/README.md) |
 | Render the multiplane studies | Python 3.10+, Pillow, NumPy, and FFmpeg. [Reproduction steps](examples/multiplane-animation/README.md) |
 | Render the VFX studies | Node.js 22+, `@napi-rs/canvas` 1.2.1, and FFmpeg. Manga Focus and Graphic Rhythm also use a pinned JIZURA checkout (MIT). [Reproduction steps](examples/animation-vfx-direction/README.md#reproduce-the-gifs) · [Dependency licenses](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
+| Render the illustrated VFX studies | PixiJS 8.21.0, PixiJS Filters 6.1.5, GLSL, GSAP 3.15.1, pinned JIZURA, local Chromium, Node.js 22+ and FFmpeg. PNG assets are included. [Reproduction and versions](examples/animation-vfx-direction/studio/README.md#tools-and-reproduction) · [Dependency licenses](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
 | Render the typography studies | JIZURA v0.14.0 (MIT), Node.js 22+, `@napi-rs/canvas` 1.2.1, FFmpeg, and four pinned OFL fonts. [Reproduction steps](examples/typography-direction/README.md#reproduce-the-gifs) · [Dependencies and licenses](skills/typography-direction/references/jizura.md#what-the-local-experiments-validate) |
 
 The packaged skills and scripts require no separate paid API, API key, or external MCP connection.

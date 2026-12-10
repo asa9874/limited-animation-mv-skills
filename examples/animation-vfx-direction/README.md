@@ -1,5 +1,7 @@
 # 16:9 animation VFX studies
 
+The illustrated **Daylight Ribbon** and **Afterglow Glint** studies add generated painted plates and alpha assets, sprites, GLSL ribbon treatment, localized bloom and JIZURA accents. See the [matched procedural and illustrated GIFs, FHD PNGs, and render source](studio/README.md).
+
 Ten short shots reuse the [five Hatsune Miku cels](../camera-direction/cels/) from the camera examples. The repository owner generated and supplied the [Google Imagen reference](../references/pose-transition-reference.png). The background designs, drawings for the splash and smear, and auxiliary graphics were made for these studies. Each GIF is **480 × 270, 25 fps, 4.8 seconds**. They are silent shot previews with an authored cue timeline.
 
 ## Individual examples

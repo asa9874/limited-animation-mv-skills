@@ -1,6 +1,6 @@
 ---
 name: animation-vfx-direction
-description: Direct and produce anime and Vocaloid MV visual effects around drawn performances or editorial cues. Use for impact frames, manga marks, drawn effects, smears, trails, graphics, particles, stylized light, localized distortion, and rhythm-synced compositing.
+description: Art-direct and produce stylized 2D anime and Vocaloid MV effects. Use for drawn FX, image-generated alpha assets, sprite sequences, manga marks, impact frames, ribbons, glints, glitter, kawaii accents, emotional light, and shader or procedural effects around drawn performances and music cues.
 ---
 
 # Animation VFX Direction
@@ -12,16 +12,20 @@ Give the effect a dramatic job. It can make weight or direction readable, show t
 1. Review the cut at its intended speed with the available audio. Mark the action or musical anchor, view size, motion vector, drawing holds, protected landmarks, and next cut. Translate the request into one observable change, such as a hand leaving a bright path or a floor contact releasing a little ink shape.
 2. Choose a silhouette, a value hierarchy, and an anchor before adding detail. A clipped manga wedge, held painted ripple, coarse particle silhouette, shaped light band, and expanding mask describe different events. Choose from the shot's emotion, scale, and material. Decide what leads, reads at the peak, and follows.
 3. Assign an editable pass to each meaningful responsibility. Record time in the project's clock and the render sample rate. Name the target, coordinate space, matte or depth relationship, blend, cue, envelope, and exposure cadence. Keep character, matte, light, and optical treatment separately accessible when their timing or placement needs revision.
-4. Block with plain shapes and the actual cel. Play the shot with and without the effect. Check frames before, during, and after the cue. Protect the eyes, contact, silhouette, and lyric according to the shot. Then refine shape, spacing, timing, and palette with the audio where available.
+4. Block with the actual cel, environment, and a low-cost proxy. Select a medium for each pass. Draw or generate irregular silhouettes, texture or exposure keys as separate alpha assets. Use procedural controls for repeatable motion and reserve shader work for a specific pixel-level behavior. Inspect asset edges, registration, and transparency on both light and dark plates before animation.
+5. Render with the effect muted, blocked, and refined around the same performance. Compare the cue at playback speed and the target display size. Check the face, hands, foot contact or lyrics at the peak, and check how detail survives encoding. Rework the shape, anchor, opacity, or timing of the weakest layer and render again.
 
 ## Choose references by the effect
 
 | Use case | Read |
 |---|---|
 | Impact poses, rushes, manga marks, drawn energy, ghosts, trails, and acting accents | [Drawn and graphic effects](references/drawn-graphic-effects.md) |
+| Flat MV art direction, illustration and generated alpha assets, sparkles, ribbons, iridescence, sunlight, and visual critique | [VFX art direction](references/art-direction.md) |
 | Particles, masks, light, distortion, rhythm, and shot combinations | [Timing and compositing](references/timing-and-compositing.md) |
 | Choosing a stack, integrating JIZURA, reusing primitives, and license checks | [Implementation routes](references/implementation.md) |
 | Anime effects, sakuga, manga, and MV craft sources | [Production research](references/research.md) |
+
+The paired scene studies show how a code sketch and an authored raster, sprite, and shader treatment can share one layout and cue plan. [Repository examples](https://github.com/asa9874/limited-animation-skills/blob/main/examples/animation-vfx-direction/studio/README.md)
 
 ## Coordinate with the other skills
 

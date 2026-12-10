@@ -65,6 +65,8 @@ The five Miku cels also appear in nine 16:9 spatial studies with new sets and pr
 
 ## Animation VFX studies
 
+Daylight Ribbon and Afterglow Glint compare a procedural sketch with painted alpha sprites, GLSL ribbon iridescence, and localized glints on the same pose and stage. [Paired GIFs and FHD stills](animation-vfx-direction/studio/README.md)
+
 Ten 16:9 shots reuse the Miku cels with original effect shapes and set designs. The individual studies range from drawn splash keys and manga lines to masked refraction and beat-phased graphics. The two combinations add ink accents to Soft Spring and a depth-split trail to a multiplane camera move. [VFX GIFs, dependencies, and reproduction commands](animation-vfx-direction/README.md)
 
 ## Typography studies
@@ -81,6 +83,6 @@ Ten 16:9 studies use the shared cels and JIZURA v0.14.0. They include vertical J
 
 같은 작화에 새 배경과 소품을 합성한 16:9 공간 연출은 개별 7편과 조합 2편으로 구성됩니다. [멀티플레인 GIF와 재현 방법](multiplane-animation/README.md)
 
-미쿠 작화에 새 이펙트를 더한 16:9 VFX 연출은 개별 8편과 조합 2편입니다. [VFX GIF와 재현 방법](animation-vfx-direction/README.md)
+미쿠 작화에 새 이펙트를 더한 16:9 예제는 개별 8편과 조합 2편입니다. 두 장면에서는 같은 작화와 배경으로 도형 시안과 알파 스프라이트·셰이더 합성본을 나란히 비교합니다. [VFX GIF와 재현 방법](animation-vfx-direction/README.md) · [두 장면의 비교 GIF와 FHD PNG](animation-vfx-direction/studio/README.md)
 
 JIZURA로 제작한 16:9 타이포그래피 연출은 개별 8편과 조합 2편입니다. [타이포그래피 GIF와 재현 방법](typography-direction/README.md)

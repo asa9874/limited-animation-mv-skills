@@ -10,7 +10,7 @@
 | [`pose-transition-direction`](skills/pose-transition-direction/SKILL.md) | MV 포즈 전환, 접지와 바운스, 예비 동작과 후속 움직임, 그래픽·효과음 타이밍 | 컷별 연출안과 프레임 단위 스프링 곡선 계산 도구 |
 | [`camera-direction`](skills/camera-direction/SKILL.md) | 숏 크기·앵글, 구도, 동적 카메라, 패럴랙스, 렌즈·초점, 타이밍과 숏 연속성 | 카메라 연출안과 별도로 재현 가능한 16:9 시연 |
 | [`multiplane-animation`](skills/multiplane-animation/SKILL.md) | 2.5D 세트 구축, 일러스트 투영, 3D 카드, 가림, 공간 타이포, 깊이맵과 조명 | 공간과 레이어 설계, 재현 가능한 16:9 시연 |
-| [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | 임팩트 프레임, 손그림·만화 이펙트, 잔상과 궤적, 그래픽, 조명, 왜곡과 리듬 합성 | 이펙트 큐와 레이어 설계, 재현 가능한 16:9 시연 |
+| [`animation-vfx-direction`](skills/animation-vfx-direction/SKILL.md) | 2D 애니메이션 VFX 미술 연출, 손그림·생성 스프라이트, 만화 효과, 리본, 글린트, 조명과 셰이더 | 이펙트 큐와 레이어 설계, 알파 에셋 제작, 16:9 재현 예제 |
 | [`typography-direction`](skills/typography-direction/SKILL.md) | JIZURA 기반 일본어·한국어·영어 레터링, 가사 모션, 자막, 가라오케, 공간 타이포 | 문자 배치와 큐 설계, 재현 가능한 16:9 시연 |
 
 ## 제작 예제
@@ -60,6 +60,13 @@ GIF는 무음 미리보기입니다. 연결된 MP4에는 스테레오 효과음�
 [개별 GIF 7개, 조합 GIF 2개, 렌더링 재현 방법](examples/multiplane-animation/README.md)
 
 ### 16:9 애니메이션 VFX 예제
+
+| Daylight Ribbon | Afterglow Glint |
+|---|---|
+| <img src="examples/animation-vfx-direction/studio/media/daylight/hybrid.gif" width="320" alt="햇살이 드는 바닷가 테라스에서 분홍 리본과 꽃잎 사이로 착지하는 미쿠"> | <img src="examples/animation-vfx-direction/studio/media/afterglow/hybrid.gif" width="320" alt="해질녘 온실에서 윙크하는 미쿠와 진주빛 리본, 은은한 글린트"> |
+| 착지에 맞춰 펼쳐지는 리본 작화와 반짝임 | GLSL 진주광, 국소 블룸, 포일 조각과 JIZURA 후속 글린트 |
+
+[도형 시안과 개선본 GIF 비교, FHD PNG, 에셋 프롬프트와 재현 방법](examples/animation-vfx-direction/studio/README.md)
 
 | 손그림 물보라 | 리듬 그래픽 | 멀티플레인 카메라 + 궤적 |
 |---|---|---|
@@ -127,6 +134,7 @@ python skills/pose-transition-direction/scripts/spring_curve.py --fps 60 --durat
 | 카메라 예제 렌더링 | Python 3.10 이상, Pillow 12, FFmpeg. [재현 방법](examples/camera-direction/README.md) |
 | 멀티플레인 예제 렌더링 | Python 3.10 이상, Pillow, NumPy, FFmpeg. [재현 방법](examples/multiplane-animation/README.md) |
 | VFX 예제 렌더링 | Node.js 22 이상, `@napi-rs/canvas` 1.2.1, FFmpeg. **Manga Focus**와 **Graphic Rhythm**은 특정 리비전의 JIZURA(MIT)도 사용합니다. [재현 방법](examples/animation-vfx-direction/README.md#reproduce-the-gifs) · [의존성 라이선스](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
+| 일러스트 기반 VFX 예제 렌더링 | PixiJS 8.21.0, PixiJS Filters 6.1.5, GLSL, GSAP 3.15.1, 지정 리비전의 JIZURA, 로컬 Chromium, Node.js 22 이상, FFmpeg를 사용합니다. PNG 에셋을 함께 제공합니다. [재현 방법과 버전](examples/animation-vfx-direction/studio/README.md#tools-and-reproduction) · [의존성 라이선스](skills/animation-vfx-direction/references/implementation.md#license-and-dependency-record) |
 | 타이포그래피 예제 렌더링 | JIZURA v0.14.0(MIT), Node.js 22 이상, `@napi-rs/canvas` 1.2.1, FFmpeg, 리비전을 고정한 OFL 서체 네 종. [재현 방법](examples/typography-direction/README.md#reproduce-the-gifs) · [의존성 및 라이선스](skills/typography-direction/references/jizura.md#what-the-local-experiments-validate) |
 
 스킬과 로컬 도구는 별도 유료 API, API 키, 외부 MCP 연결을 요구하지 않습니다.
